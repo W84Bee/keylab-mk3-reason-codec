@@ -1,0 +1,44 @@
+Scope	Propellerhead Software	se.propellerheads.radicalpiano
+Define Group	Page	Tone	Space	Keys	Global
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Radical Piano"
+Map	device_icon		"CIRCLE_PIANO"
+
+Map	select_device_page_1		Page=Tone
+Map	select_device_page_2		Page=Space
+Map	select_device_page_3		Page=Keys
+Map	select_device_page_4		Page=Global
+
+Map	device_encoder_1		Character			Tone
+Map	device_encoder_2		Microphone 1 Type			Tone
+Map	device_encoder_3		Microphone 2 Type			Tone
+Map	device_encoder_4		Microphone and Instrument Blend			Tone
+Map	device_encoder_5		EQ Lo Gain			Tone
+Map	device_encoder_6		EQ Mid Gain			Tone
+Map	device_encoder_7		EQ Hi Gain			Tone
+
+Map	fader_1		EQ On/Off			Tone
+
+Map	device_encoder_1		Ambience Level			Space
+Map	device_encoder_2		Ambience Type			Space
+Map	device_encoder_3		Stereo Width			Space
+Map	device_encoder_4		Compression Amount			Space
+
+Map	device_encoder_1		Key Down Level			Keys
+Map	device_encoder_2		Key Up Level			Keys
+Map	device_encoder_3		Pedal Level			Keys
+Map	device_encoder_4		Symp Res Release Time			Keys
+Map	device_encoder_5		Symp Res Level			Keys
+Map	device_encoder_6		Vel Response Low			Keys
+Map	device_encoder_7		Vel Response High			Keys
+Map	device_encoder_8		Vel Response Curve			Keys
+
+Map	device_encoder_1		Env Attack			Global
+Map	device_encoder_2		Env Decay Curve			Global
+Map	device_encoder_3		Env Release			Global
+Map	device_encoder_4		Tune			Global
+Map	device_encoder_5		Tune Drift			Global
+
+Map	fader_9		Master Volume

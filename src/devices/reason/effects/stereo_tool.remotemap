@@ -1,0 +1,16 @@
+Scope	Propellerhead Software	se.propellerheads.StereoTool
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Stereo Tool"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Frequency			Main
+Map	device_encoder_3		Low Bypass			Main
+Map	device_encoder_4		Widening			Main
+
+Map	fader_1		Mono			Main

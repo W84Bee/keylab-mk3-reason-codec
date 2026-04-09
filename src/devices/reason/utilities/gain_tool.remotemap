@@ -1,0 +1,37 @@
+Scope	Propellerhead Software	se.propellerheads.GainTool
+Define Group	Page	Gain	X-Fade	Pan	Route
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Gain Tool"
+Map	device_icon		"CIRCLE_CONTROLLER"
+
+Map	select_device_page_1		Page=Gain
+Map	select_device_page_2		Page=X-Fade
+Map	select_device_page_3		Page=Pan
+Map	select_device_page_4		Page=Route
+
+Map	device_encoder_1		Input Mode			Gain
+Map	device_encoder_2		Main Mix Gain			Gain
+Map	device_encoder_3		Aux Mix Gain			Gain
+Map	device_encoder_4		Gain			Gain
+
+Map	fader_1		Gain On			Gain
+Map	fader_2		Mute			Gain
+Map	fader_3		Mono			Gain
+
+Map	device_encoder_1		Main X-Fade Gain			X-Fade
+Map	device_encoder_2		Aux X-Fade Gain			X-Fade
+Map	device_encoder_3		X-Fade			X-Fade
+
+Map	device_encoder_1		Pan Left			Pan
+Map	device_encoder_2		Pan Right			Pan
+Map	device_encoder_3		Pan			Pan
+Map	device_encoder_4		Width			Pan
+
+Map	device_encoder_1		Output Mode			Route
+Map	device_encoder_2		Route			Route
+
+Map	fader_1		Invert Left			Route
+Map	fader_2		Invert Right			Route
+Map	fader_3		Swap L-R			Route

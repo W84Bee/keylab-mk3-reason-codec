@@ -1,0 +1,91 @@
+Scope	Propellerhead Software	se.propellerheads.Ripley
+Define Group	Page	Delay	Filter	Space	Noise	Distort	Digital	LFO 1	Inactive
+Define Group	Page2	Mix	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Ripley"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Delay
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=Space
+Map	select_device_page_4		Page=Noise
+Map	select_device_page_5		Page=Distort
+Map	select_device_page_6		Page=Digital
+Map	select_device_page_7		Page=LFO 1
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Mix
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	fader_1		Delay On			Delay
+Map	fader_2		Delay Tempo Sync			Delay
+Map	fader_3		Keep Pitch			Delay
+Map	fader_4		Freeze			Delay
+Map	fader_5		Dual Delay			Delay
+Map	fader_6		Feedback Limiter			Delay
+Map	fader_7		Ping Pong			Delay
+Map	fader_8		Wobbler On			Delay
+
+Map	device_encoder_1		Filter Type			Filter
+Map	device_encoder_2		Band Freq Shift			Filter
+Map	device_encoder_3		Band Offset L-R			Filter
+Map	device_encoder_4		Lo Cut Freq			Filter
+Map	device_encoder_5		Hi Cut Freq			Filter
+Map	device_encoder_6		Wobbler Amount			Filter
+
+Map	fader_1		Filter On			Filter
+
+Map	device_encoder_1		Space Amount			Space
+Map	device_encoder_2		Space Decay			Space
+Map	device_encoder_3		Space Size			Space
+Map	device_encoder_4		Space Width			Space
+
+Map	fader_1		Space On			Space
+Map	fader_2		Space Parallel			Space
+
+Map	device_encoder_1		Noise Amount			Noise
+Map	device_encoder_2		Noise Character			Noise
+Map	device_encoder_3		Noise High End			Noise
+Map	device_encoder_4		Noise Type			Noise
+Map	device_encoder_5		Noise Position			Noise
+
+Map	fader_1		Noise On			Noise
+Map	fader_2		Noise Stereo			Noise
+
+Map	device_encoder_1		Dist Dry-Wet			Distort
+Map	device_encoder_2		Dist Tone			Distort
+Map	device_encoder_3		Dist Drive			Distort
+Map	device_encoder_4		Dist Position			Distort
+
+Map	fader_1		Dist On			Distort
+
+Map	device_encoder_1		Digital Dry-Wet			Digital
+Map	device_encoder_2		Rate Crush			Digital
+Map	device_encoder_3		Bit Crush			Digital
+Map	device_encoder_4		Digital Position			Digital
+
+Map	fader_1		Digital On			Digital
+
+Map	device_encoder_1		LFO1 Wave			LFO 1
+Map	device_encoder_2		LFO1 Rate			LFO 1
+Map	device_encoder_3		LFO1 Synced Rate			LFO 1
+Map	device_encoder_4		LFO1 Phase			LFO 1
+Map	device_encoder_5		LFO1 Mod1 Amt			LFO 1
+Map	device_encoder_6		LFO1 Mod2 Amt			LFO 1
+Map	device_encoder_7		LFO1 Mod3 Amt			LFO 1
+
+Map	fader_1		LFO1 Sync			LFO 1
+
+Map	device_encoder_1		Dry-Wet			Mix
+Map	device_encoder_2		Output Gain			Mix
+Map	device_encoder_3		Ducker Amount			Mix
+Map	device_encoder_4		EQ Low Gain			Mix
+Map	device_encoder_5		EQ Mid Gain			Mix
+Map	device_encoder_6		EQ Mid Q			Mix
+Map	device_encoder_7		EQ Mid Frequency			Mix
+Map	device_encoder_8		EQ High Gain			Mix
+
+Map	fader_1		Ducker On			Mix
+Map	fader_2		EQ On			Mix

@@ -1,0 +1,75 @@
+Scope	Propellerheads	NN19 Digital Sampler
+Define Group	Page	Osc	Filter	AmpEnv	Mod	Wheel
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"NN19"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=AmpEnv
+Map	select_device_page_4		Page=Mod
+Map	select_device_page_5		Page=Wheel
+
+Map	device_encoder_1		Sample Start			Osc
+Map	device_encoder_2		Osc Octave			Osc
+Map	device_encoder_3		Osc Semitone			Osc
+Map	device_encoder_4		Osc Fine Tune			Osc
+Map	device_encoder_5		Osc Kbd Track			Osc
+Map	device_encoder_6		Osc Env Amount			Osc
+Map	device_encoder_7		Portamento			Osc
+Map	device_encoder_8		Polyphony			Osc
+
+Map	fader_1		Key Mode			Osc
+Map	fader_2		Stereo Spread			Osc
+Map	fader_3		Spread Mode			Osc
+Map	fader_4		Low Bandwidth On/Off			Osc
+Map	fader_5		High Quality Interpolation			Osc
+Map	fader_6		Solo Sample			Osc
+Map	fader_7		Sample			Osc
+Map	fader_8		Pitch Bend Range			Osc
+
+Map	device_encoder_1		Filter On/Off			Filter
+Map	device_encoder_2		Filter Mode			Filter
+Map	device_encoder_3		Filter Freq			Filter
+Map	device_encoder_4		Filter Res			Filter
+Map	device_encoder_5		Filter Kbd Track			Filter
+Map	device_encoder_6		Filter Env Amount			Filter
+Map	device_encoder_7		Filter Env Invert			Filter
+
+Map	fader_1		Filter Env Attack			Filter
+Map	fader_2		Filter Env Decay			Filter
+Map	fader_3		Filter Env Sustain			Filter
+Map	fader_4		Filter Env Release			Filter
+
+Map	device_encoder_1		Amp Env Attack			AmpEnv
+Map	device_encoder_2		Amp Env Decay			AmpEnv
+Map	device_encoder_3		Amp Env Sustain			AmpEnv
+Map	device_encoder_4		Amp Env Release			AmpEnv
+Map	fader_1		Master Level			AmpEnv
+
+Map	device_encoder_1		LFO Rate			Mod
+Map	device_encoder_2		LFO Amount			Mod
+Map	device_encoder_3		LFO Wave			Mod
+Map	device_encoder_4		LFO Dest			Mod
+Map	device_encoder_5		LFO Sync Enable			Mod
+Map	device_encoder_6		Ext Mod Select			Mod
+Map	device_encoder_7		Filter Freq Ext Mod			Mod
+Map	device_encoder_8		LFO Ext Mod			Mod
+
+Map	fader_1		Amp Ext Mod			Mod
+Map	fader_2		Amp Vel Amount			Mod
+Map	fader_3		Filter Env Vel Amount			Mod
+Map	fader_4		Filter Decay Vel Amount			Mod
+Map	fader_5		Amp Attack Vel Amount			Mod
+Map	fader_6		Sample Start Vel Amount			Mod
+
+Map	device_encoder_1		Filter Freq Mod Wheel Amount			Wheel
+Map	device_encoder_2		Filter Res Mod Wheel Amount			Wheel
+Map	device_encoder_3		Filter Decay Mod Wheel Amount			Wheel
+Map	device_encoder_4		Amp Mod Wheel Amount			Wheel
+Map	device_encoder_5		LFO Mod Wheel Amount			Wheel
+Map	fader_1		Mod Wheel			Wheel
+
+Map	fader_9		Master Level

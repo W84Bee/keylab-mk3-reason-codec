@@ -1,0 +1,21 @@
+Scope	Propellerheads	MClass Compressor
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"MClass Compressor"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Input Gain			Main
+Map	device_encoder_3		Threshold			Main
+Map	device_encoder_4		Ratio			Main
+Map	device_encoder_5		Attack			Main
+Map	device_encoder_6		Release			Main
+Map	device_encoder_7		Output Gain			Main
+
+Map	fader_1		Soft Knee			Main
+Map	fader_2		Sidechain Solo			Main
+Map	fader_3		Adapt			Main

@@ -1,0 +1,49 @@
+Scope	Propellerhead Software	se.propellerheads.BeatMap
+Define Group	Page	Map	Triggers	Notes	Mirror
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Beat Map"
+Map	device_icon		"CIRCLE_PADS"
+
+Map	select_device_page_1		Page=Map
+Map	select_device_page_2		Page=Triggers
+Map	select_device_page_3		Page=Notes
+Map	select_device_page_4		Page=Mirror
+
+Map	device_encoder_1		X Position			Map
+Map	device_encoder_2		Y Position			Map
+Map	device_encoder_3		Beat Map			Map
+Map	device_encoder_4		Rate			Map
+Map	device_encoder_5		Shuffle			Map
+Map	device_encoder_6		Reset Step			Map
+
+Map	fader_1		On			Map
+Map	fader_2		Run			Map
+
+Map	fader_1		Kick Trigger			Triggers
+Map	fader_2		Kick Mirror Trigger			Triggers
+Map	fader_3		Snare Trigger			Triggers
+Map	fader_4		Snare Mirror Trigger			Triggers
+Map	fader_5		Hat Trigger			Triggers
+Map	fader_6		Hat Mirror Trigger			Triggers
+Map	fader_7		Perc Trigger			Triggers
+Map	fader_8		Perc Mirror Trigger			Triggers
+
+Map	device_encoder_1		Kick Density			Notes
+Map	device_encoder_2		Kick Note			Notes
+Map	device_encoder_3		Snare Density			Notes
+Map	device_encoder_4		Snare Note			Notes
+Map	device_encoder_5		Hat Density			Notes
+Map	device_encoder_6		Hat Note			Notes
+Map	device_encoder_7		Perc Density			Notes
+Map	device_encoder_8		Perc Note			Notes
+
+Map	device_encoder_1		Kick Mirror Velocity			Mirror
+Map	device_encoder_2		Kick Mirror Note			Mirror
+Map	device_encoder_3		Snare Mirror Velocity			Mirror
+Map	device_encoder_4		Snare Mirror Note			Mirror
+Map	device_encoder_5		Hat Mirror Velocity			Mirror
+Map	device_encoder_6		Hat Mirror Note			Mirror
+Map	device_encoder_7		Perc Mirror Velocity			Mirror
+Map	device_encoder_8		Perc Mirror Note			Mirror

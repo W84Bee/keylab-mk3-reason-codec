@@ -1,0 +1,10 @@
+Mimic = {
+		[1] = "Global",
+		[2] = "Engine",
+		[3] = "Zone 1",
+		[4] = "Zone 2",
+		[5] = "Zone 3",
+		[6] = "Zone 4",
+		[7] = "FX/Send",
+		[8] = "Mod",
+	},

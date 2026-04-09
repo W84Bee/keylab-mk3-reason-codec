@@ -1,0 +1,125 @@
+Scope	Propellerhead Software	se.propellerheads.Mimic
+Define Group	Page	Global	Engine	Zone 1	Zone 2	Zone 3	Zone 4	FX/Send	Inactive
+Define Group	Page2	Mod	Inactive2
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Mimic"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Global
+Map	select_device_page_2		Page=Engine
+Map	select_device_page_3		Page=Zone 1
+Map	select_device_page_4		Page=Zone 2
+Map	select_device_page_5		Page=Zone 3
+Map	select_device_page_6		Page=Zone 4
+Map	select_device_page_7		Page=FX/Send
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Mod
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Master Volume			Global
+Map	device_encoder_2		Play Mode			Global
+Map	device_encoder_3		Algorithm			Global
+Map	device_encoder_4		Record Sample			Global
+
+Map	device_encoder_1		Start Pos 1			Engine
+Map	device_encoder_2		End Pos 1			Engine
+Map	device_encoder_3		Loop Length 1			Engine
+Map	device_encoder_4		Stretch Speed 1			Engine
+Map	device_encoder_5		Grain Len 1			Engine
+Map	device_encoder_6		Voice Formant 1			Engine
+Map	device_encoder_7		Pitch Semi 1			Engine
+Map	device_encoder_8		Pan 1			Engine
+
+Map	fader_1		Reverse 1			Engine
+Map	fader_2		Loop On 1			Engine
+Map	fader_3		Global Pos 1			Engine
+Map	fader_4		Transients On 1			Engine
+Map	fader_5		Play Thru 1			Engine
+Map	fader_6		Snap Slices 1			Engine
+
+Map	device_encoder_1		Amp Gain 1			Zone 1
+Map	device_encoder_2		Amp Attack 1			Zone 1
+Map	device_encoder_3		Amp Decay 1			Zone 1
+Map	device_encoder_4		Amp Sustain 1			Zone 1
+Map	device_encoder_5		Amp Release 1			Zone 1
+Map	device_encoder_6		Filter Freq 1			Zone 1
+Map	device_encoder_7		Filter Reso 1			Zone 1
+Map	device_encoder_8		Filter Env 1			Zone 1
+
+Map	fader_1		Filter Attack 1			Zone 1
+Map	fader_2		Filter Decay 1			Zone 1
+Map	fader_3		Filter Sustain 1			Zone 1
+Map	fader_4		Filter Release 1			Zone 1
+Map	fader_5		Filter Type 1			Zone 1
+Map	fader_6		Filter Drive 1			Zone 1
+
+Map	device_encoder_1		Amp Gain 2			Zone 2
+Map	device_encoder_2		Amp Attack 2			Zone 2
+Map	device_encoder_3		Amp Decay 2			Zone 2
+Map	device_encoder_4		Amp Sustain 2			Zone 2
+Map	device_encoder_5		Amp Release 2			Zone 2
+Map	device_encoder_6		Filter Freq 2			Zone 2
+Map	device_encoder_7		Filter Reso 2			Zone 2
+Map	device_encoder_8		Filter Env 2			Zone 2
+
+Map	fader_1		Filter Attack 2			Zone 2
+Map	fader_2		Filter Decay 2			Zone 2
+Map	fader_3		Filter Sustain 2			Zone 2
+Map	fader_4		Filter Release 2			Zone 2
+Map	fader_5		Filter Type 2			Zone 2
+Map	fader_6		Filter Drive 2			Zone 2
+
+Map	device_encoder_1		Amp Gain 3			Zone 3
+Map	device_encoder_2		Amp Attack 3			Zone 3
+Map	device_encoder_3		Amp Decay 3			Zone 3
+Map	device_encoder_4		Amp Sustain 3			Zone 3
+Map	device_encoder_5		Amp Release 3			Zone 3
+Map	device_encoder_6		Filter Freq 3			Zone 3
+Map	device_encoder_7		Filter Reso 3			Zone 3
+Map	device_encoder_8		Filter Env 3			Zone 3
+
+Map	fader_1		Filter Attack 3			Zone 3
+Map	fader_2		Filter Decay 3			Zone 3
+Map	fader_3		Filter Sustain 3			Zone 3
+Map	fader_4		Filter Release 3			Zone 3
+Map	fader_5		Filter Type 3			Zone 3
+Map	fader_6		Filter Drive 3			Zone 3
+
+Map	device_encoder_1		Amp Gain 4			Zone 4
+Map	device_encoder_2		Amp Attack 4			Zone 4
+Map	device_encoder_3		Amp Decay 4			Zone 4
+Map	device_encoder_4		Amp Sustain 4			Zone 4
+Map	device_encoder_5		Amp Release 4			Zone 4
+Map	device_encoder_6		Filter Freq 4			Zone 4
+Map	device_encoder_7		Filter Reso 4			Zone 4
+Map	device_encoder_8		Filter Env 4			Zone 4
+
+Map	fader_1		Filter Attack 4			Zone 4
+Map	fader_2		Filter Decay 4			Zone 4
+Map	fader_3		Filter Sustain 4			Zone 4
+Map	fader_4		Filter Release 4			Zone 4
+Map	fader_5		Filter Type 4			Zone 4
+Map	fader_6		Filter Drive 4			Zone 4
+
+Map	device_encoder_1		Effect Type 1			FX/Send
+Map	device_encoder_2		Effect Mix 1			FX/Send
+Map	device_encoder_3		Effect Mod 1			FX/Send
+Map	device_encoder_4		Send1 1			FX/Send
+Map	device_encoder_5		Send2 1			FX/Send
+Map	device_encoder_6		Squeeze 1			FX/Send
+
+Map	device_encoder_1		LFO Rate 1			Mod
+Map	device_encoder_2		LFO Synced Rate 1			Mod
+Map	device_encoder_3		LFO Delay 1			Mod
+Map	device_encoder_4		LFO Wave 1			Mod
+Map	device_encoder_5		Filter Mod 1			Mod
+Map	device_encoder_6		Filter ModAmt 1			Mod
+Map	device_encoder_7		Pitch Mod 1			Mod
+Map	device_encoder_8		Pitch ModAmt 1			Mod
+
+Map	fader_1		LFO Beat Sync 1			Mod
+Map	fader_2		LFO Key Sync 1			Mod

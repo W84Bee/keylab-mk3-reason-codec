@@ -1,0 +1,19 @@
+Scope	Propellerheads	PH-90 Phaser
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"PH-90"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Frequency			Main
+Map	device_encoder_3		Split			Main
+Map	device_encoder_4		Width			Main
+Map	device_encoder_5		Rate			Main
+Map	device_encoder_6		Frequency Modulation			Main
+Map	device_encoder_7		Feedback			Main
+
+Map	fader_1		LFO Sync Enable			Main

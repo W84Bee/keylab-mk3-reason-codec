@@ -1,0 +1,67 @@
+Scope	Propellerhead Software	se.propellerheads.Monotone
+Define Group	Page	Osc	Filter	AmpEnv	LFO/FX	Global
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Monotone"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=AmpEnv
+Map	select_device_page_4		Page=LFO/FX
+Map	select_device_page_5		Page=Global
+
+Map	device_encoder_1		Osc1 Wave			Osc
+Map	device_encoder_2		Osc1 Oct			Osc
+Map	device_encoder_3		Osc2 Wave			Osc
+Map	device_encoder_4		Osc2 Oct			Osc
+Map	device_encoder_5		Osc2 Pitch			Osc
+Map	device_encoder_6		Osc Detune			Osc
+Map	device_encoder_7		Osc Mix			Osc
+Map	device_encoder_8		Noise			Osc
+
+Map	fader_1		FM Env Amt			Osc
+Map	fader_2		Pitch LFO Amt			Osc
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Reso			Filter
+Map	device_encoder_3		Filter Drive			Filter
+Map	device_encoder_4		Filter Env Amount			Filter
+Map	device_encoder_5		Filter Key Amt			Filter
+Map	device_encoder_6		Filter LFO Amt			Filter
+Map	device_encoder_7		Filter Vel			Filter
+
+Map	fader_1		Filter Attack			Filter
+Map	fader_2		Filter Decay			Filter
+Map	fader_3		Filter Sustain			Filter
+Map	fader_4		Filter Release			Filter
+
+Map	device_encoder_1		Amp Attack			AmpEnv
+Map	device_encoder_2		Amp Decay			AmpEnv
+Map	device_encoder_3		Amp Sustain			AmpEnv
+Map	device_encoder_4		Amp Release			AmpEnv
+Map	device_encoder_5		Amp Velocity			AmpEnv
+
+Map	fader_1		Volume			AmpEnv
+
+Map	device_encoder_1		LFO Rate			LFO/FX
+Map	device_encoder_2		LFO Wave			LFO/FX
+Map	device_encoder_3		Chorus Amount			LFO/FX
+Map	device_encoder_4		Chorus Rate			LFO/FX
+Map	device_encoder_5		Chorus Spread			LFO/FX
+Map	device_encoder_6		Delay Amount			LFO/FX
+Map	device_encoder_7		Delay Feedback			LFO/FX
+Map	device_encoder_8		Delay Time			LFO/FX
+
+Map	fader_1		Delay Pingpong			LFO/FX
+Map	fader_2		Wheel Filter Amt			LFO/FX
+Map	fader_3		Wheel LFO Amt			LFO/FX
+
+Map	device_encoder_1		Portamento			Global
+Map	device_encoder_2		Portamento Mode			Global
+Map	device_encoder_3		Bend Range			Global
+
+Map	fader_1		ReTrig			Global
+
+Map	fader_9		Volume

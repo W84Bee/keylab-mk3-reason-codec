@@ -1,0 +1,17 @@
+Scope	Propellerheads	MClass Stereo Imager
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"MClass Stereo Imager"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Low Width			Main
+Map	device_encoder_3		High Width			Main
+Map	device_encoder_4		X-Over Frequency			Main
+Map	device_encoder_5		Solo Mode			Main
+
+Map	fader_1		Separate Out Mode			Main

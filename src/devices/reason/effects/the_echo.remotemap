@@ -1,0 +1,45 @@
+Scope	Propellerheads	The Echo
+Define Group	Page	Delay	Diffuse	Filter	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"The Echo"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Delay
+Map	select_device_page_2		Page=Diffuse
+Map	select_device_page_3		Page=Filter
+Map	select_device_page_4		Page=Mix
+
+Map	device_encoder_1		Delay Time			Delay
+Map	device_encoder_2		Right Ch Time Offset			Delay
+Map	device_encoder_3		Feedback			Delay
+Map	device_encoder_4		Right Ch Feedback Offset			Delay
+Map	device_encoder_5		Ping-Pong Pan			Delay
+Map	device_encoder_6		Input Mode			Delay
+
+Map	fader_1		Sync			Delay
+Map	fader_2		Keep Pitch			Delay
+Map	fader_3		Ping-Pong Mode			Delay
+
+Map	device_encoder_1		Diffuse Spread			Diffuse
+Map	device_encoder_2		Diffuse Amount			Diffuse
+Map	device_encoder_3		Drive Amount			Diffuse
+Map	device_encoder_4		Drive Type			Diffuse
+
+Map	fader_1		Diffuse On			Diffuse
+
+Map	device_encoder_1		Filter Frequency			Filter
+Map	device_encoder_2		Filter Resonance			Filter
+Map	device_encoder_3		Envelope			Filter
+Map	device_encoder_4		Wobble			Filter
+Map	device_encoder_5		LFO Rate			Filter
+Map	device_encoder_6		LFO Amount			Filter
+
+Map	fader_1		Filter On			Filter
+Map	fader_2		Trig			Filter
+
+Map	device_encoder_1		Ducking			Mix
+Map	device_encoder_2		Dry/Wet Balance			Mix
+Map	device_encoder_3		Roll Enabled			Mix
+Map	device_encoder_4		Enabled			Mix

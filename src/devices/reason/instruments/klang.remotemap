@@ -1,0 +1,56 @@
+Scope	Propellerhead Software	se.propellerheads.Klang
+Define Group	Page	Sample	Filter	Amp	FX
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Klang"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Sample
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=Amp
+Map	select_device_page_4		Page=FX
+
+Map	device_encoder_1		Instrument			Sample
+Map	device_encoder_2		SampleStart			Sample
+Map	device_encoder_3		Octave			Sample
+Map	device_encoder_4		Semitune			Sample
+Map	device_encoder_5		Finetune			Sample
+Map	device_encoder_6		Pitch_Bend_Range			Sample
+
+Map	device_encoder_1		Filter_On			Filter
+Map	device_encoder_2		Filter_Type			Filter
+Map	device_encoder_3		Filter_Cutoff			Filter
+Map	device_encoder_4		Filter_Reso			Filter
+Map	device_encoder_5		Filter_Env			Filter
+Map	device_encoder_6		Filter_Velocity			Filter
+Map	device_encoder_7		Filter_KeyFollow			Filter
+
+Map	fader_1		Filter_Attack			Filter
+Map	fader_2		Filter_Decay			Filter
+Map	fader_3		Filter_Sustain			Filter
+Map	fader_4		Filter_Release			Filter
+
+Map	device_encoder_1		Amp_Velocity			Amp
+Map	device_encoder_2		Amp_Attack			Amp
+Map	device_encoder_3		Amp_Decay			Amp
+Map	device_encoder_4		Amp_Sustain			Amp
+Map	device_encoder_5		Amp_Release			Amp
+
+Map	device_encoder_1		Delay_On			FX
+Map	device_encoder_2		Delay_Time			FX
+Map	device_encoder_3		Synced_Delay_Time			FX
+Map	device_encoder_4		Delay_Feedback			FX
+Map	device_encoder_5		Delay_Sync			FX
+Map	device_encoder_6		Delay_PingPong			FX
+Map	device_encoder_7		Delay_Damp			FX
+Map	device_encoder_8		Delay Amount			FX
+
+Map	fader_1		Reverb_On			FX
+Map	fader_2		Reverb_Time			FX
+Map	fader_3		Reverb_PreDelay			FX
+Map	fader_4		Reverb_HighDamp			FX
+Map	fader_5		Reverb_LowDamp			FX
+Map	fader_6		Reverb Amount			FX
+
+Map	fader_9		Master_Volume

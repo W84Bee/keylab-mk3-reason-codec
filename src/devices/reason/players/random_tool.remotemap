@@ -1,0 +1,54 @@
+Scope	Propellerhead Software	se.propellerheads.RandomTool
+Define Group	Page	Chance	Pitch	Velocity	Length	Global
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Random Tool"
+Map	device_icon		"CIRCLE_PADS"
+
+Map	select_device_page_1		Page=Chance
+Map	select_device_page_2		Page=Pitch
+Map	select_device_page_3		Page=Velocity
+Map	select_device_page_4		Page=Length
+Map	select_device_page_5		Page=Global
+
+Map	device_encoder_1		Conditional Steps			Chance
+Map	device_encoder_2		Conditional Reset			Chance
+Map	device_encoder_3		Probability			Chance
+Map	device_encoder_4		Random Chance (Synced)			Chance
+
+Map	fader_1		Conditional On			Chance
+Map	fader_2		Conditional Chord			Chance
+Map	fader_3		Probability On			Chance
+
+Map	device_encoder_1		Random Pitch Mode			Pitch
+Map	device_encoder_2		Random Octaves			Pitch
+Map	device_encoder_3		Random Semitones			Pitch
+Map	device_encoder_4		Random Pitch Min			Pitch
+Map	device_encoder_5		Random Pitch Max			Pitch
+Map	device_encoder_6		Random Pitch Set To			Pitch
+Map	device_encoder_7		Random Pitch Chance			Pitch
+
+Map	fader_1		Random Pitch On			Pitch
+
+Map	device_encoder_1		Random Velocity Mode			Velocity
+Map	device_encoder_2		Random Velocity Offset			Velocity
+Map	device_encoder_3		Random Velocity Min			Velocity
+Map	device_encoder_4		Random Velocity Max			Velocity
+Map	device_encoder_5		Random Velocity Set To			Velocity
+Map	device_encoder_6		Random Velocity Chance			Velocity
+
+Map	fader_1		Random Velocity On			Velocity
+
+Map	device_encoder_1		Random Length Min			Length
+Map	device_encoder_2		Random Length Max			Length
+Map	device_encoder_3		Random Length Set To			Length
+Map	device_encoder_4		Random Length Chance			Length
+
+Map	fader_1		Random Length On			Length
+Map	fader_2		Random Length Mode			Length
+
+Map	device_encoder_1		Pattern Select			Global
+
+Map	fader_1		On			Global
+Map	fader_2		Sync Random Sections			Global

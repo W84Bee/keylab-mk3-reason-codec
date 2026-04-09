@@ -1,0 +1,25 @@
+Scope	Propellerhead Software	se.propellerheads.ScalesAndChords
+Define Group	Page	Scale	Chord
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Scales & Chords"
+Map	device_icon		"CIRCLE_PADS"
+
+Map	select_device_page_1		Page=Scale
+Map	select_device_page_2		Page=Chord
+
+Map	device_encoder_1		On/Off			Scale
+Map	device_encoder_2		Key			Scale
+Map	device_encoder_3		Scale			Scale
+Map	device_encoder_4		Filter Notes			Scale
+
+Map	fader_1		Chords			Chord
+Map	fader_2		Open Chords			Chord
+Map	fader_3		Add Octave Up			Chord
+Map	fader_4		Add Octave Down			Chord
+Map	fader_5		Add Color			Chord
+Map	fader_6		Alter			Chord
+
+Map	device_encoder_1		Notes			Chord
+Map	device_encoder_2		Inversion			Chord

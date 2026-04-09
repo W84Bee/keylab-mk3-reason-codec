@@ -1,0 +1,11 @@
+["Polytone"] = {
+		[1] = "Osc A",
+		[2] = "Filter A",
+		[3] = "Env A",
+		[4] = "Osc B",
+		[5] = "Filter B",
+		[6] = "Env B",
+		[7] = "Global",
+		[8] = "FX",
+		[9] = "Wheel",
+	},

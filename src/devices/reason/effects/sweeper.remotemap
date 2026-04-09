@@ -1,0 +1,58 @@
+Scope	Propellerhead Software	se.propellerheads.Sweeper
+Define Group	Page	Filter	Env	LFO	Follow	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Sweeper"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Env
+Map	select_device_page_3		Page=LFO
+Map	select_device_page_4		Page=Follow
+Map	select_device_page_5		Page=Mix
+
+Map	device_encoder_1		Type			Filter
+Map	device_encoder_2		Filter Type			Filter
+Map	device_encoder_3		Freq			Filter
+Map	device_encoder_4		Reso			Filter
+Map	device_encoder_5		Bandwidth			Filter
+Map	device_encoder_6		Feedback			Filter
+Map	device_encoder_7		Filter Drive			Filter
+Map	device_encoder_8		Phaser Stages			Filter
+
+Map	fader_1		Polarity			Filter
+Map	fader_2		Stereo Mode			Filter
+Map	fader_3		EditYPos			Filter
+
+Map	device_encoder_1		Env Rate			Env
+Map	device_encoder_2		Env Synced Rate			Env
+Map	device_encoder_3		Env Freq Mod			Env
+Map	device_encoder_4		Env Amp Mod			Env
+Map	device_encoder_5		Rate Mod			Env
+
+Map	fader_1		BeatSync			Env
+Map	fader_2		Env Loop			Env
+Map	fader_3		ModType			Env
+
+Map	device_encoder_1		LFO Rate			LFO
+Map	device_encoder_2		LFO Synced Rate			LFO
+Map	device_encoder_3		LFO Freq Mod			LFO
+Map	device_encoder_4		LFO Amp Mod			LFO
+Map	device_encoder_5		LFO Wave			LFO
+
+Map	fader_1		LFO Sync			LFO
+
+Map	device_encoder_1		Follow Attack			Follow
+Map	device_encoder_2		Follow Gain			Follow
+Map	device_encoder_3		Follow Release			Follow
+Map	device_encoder_4		Trig Thres			Follow
+
+Map	fader_1		Trig On			Follow
+
+Map	device_encoder_1		Spread			Mix
+Map	device_encoder_2		DryWet			Mix
+Map	device_encoder_3		Volume			Mix
+
+Map	fader_1		Enabled			Mix
+Map	fader_2		Mute Dry			Mix

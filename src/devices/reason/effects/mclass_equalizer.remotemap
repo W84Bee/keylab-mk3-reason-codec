@@ -1,0 +1,38 @@
+Scope	Propellerheads	MClass Equalizer
+Define Group	Page	Low	Para 1	Para 2	High
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"MClass Equalizer"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Low
+Map	select_device_page_2		Page=Para 1
+Map	select_device_page_3		Page=Para 2
+Map	select_device_page_4		Page=High
+
+Map	device_encoder_1		Enabled			Low
+Map	device_encoder_2		Low Shelf Frequency			Low
+Map	device_encoder_3		Low Shelf Gain			Low
+Map	device_encoder_4		Low Shelf Q			Low
+
+Map	fader_1		Low Cut Enable			Low
+Map	fader_2		Low Shelf Enable			Low
+
+Map	device_encoder_1		Parametric 1 Frequency			Para 1
+Map	device_encoder_2		Parametric 1 Gain			Para 1
+Map	device_encoder_3		Parametric 1 Q			Para 1
+
+Map	fader_1		Parametric 1 Enable			Para 1
+
+Map	device_encoder_1		Parametric 2 Frequency			Para 2
+Map	device_encoder_2		Parametric 2 Gain			Para 2
+Map	device_encoder_3		Parametric 2 Q			Para 2
+
+Map	fader_1		Parametric 2 Enable			Para 2
+
+Map	device_encoder_1		Hi Shelf Frequency			High
+Map	device_encoder_2		Hi Shelf Gain			High
+Map	device_encoder_3		Hi Shelf Q			High
+
+Map	fader_1		Hi Shelf Enable			High

@@ -1,0 +1,48 @@
+Scope	Propellerhead Software	se.propellerheads.Quartet
+Define Group	Page	Global	Chorus	BBD	FFT	Grain
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Quartet"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Global
+Map	select_device_page_2		Page=Chorus
+Map	select_device_page_3		Page=BBD
+Map	select_device_page_4		Page=FFT
+Map	select_device_page_5		Page=Grain
+
+Map	device_encoder_1		Enabled			Global
+Map	device_encoder_2		Effect Select			Global
+
+Map	fader_1		Stereo Mode			Global
+
+Map	device_encoder_1		Chorus Delay			Chorus
+Map	device_encoder_2		Chorus Depth			Chorus
+Map	device_encoder_3		Chorus DryWet			Chorus
+Map	device_encoder_4		Chorus Feedback			Chorus
+Map	device_encoder_5		Chorus Rate			Chorus
+Map	device_encoder_6		Chorus Width			Chorus
+
+Map	device_encoder_1		BBD Delay			BBD
+Map	device_encoder_2		BBD Depth			BBD
+Map	device_encoder_3		BBD DryWet			BBD
+Map	device_encoder_4		BBD Noise			BBD
+Map	device_encoder_5		BBD Rate			BBD
+Map	device_encoder_6		BBD Width			BBD
+
+Map	device_encoder_1		FFT Depth			FFT
+Map	device_encoder_2		FFT DryWet			FFT
+Map	device_encoder_3		FFT End			FFT
+Map	device_encoder_4		FFT Size			FFT
+Map	device_encoder_5		FFT Start			FFT
+Map	device_encoder_6		FFT Width			FFT
+
+Map	device_encoder_1		Grain Density			Grain
+Map	device_encoder_2		Grain Depth			Grain
+Map	device_encoder_3		Grain DryWet			Grain
+Map	device_encoder_4		Grain Jitter			Grain
+Map	device_encoder_5		Grain Size			Grain
+Map	device_encoder_6		Grain Width			Grain
+
+Map	fader_1		Grain Phase			Grain

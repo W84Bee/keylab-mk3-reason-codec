@@ -1,0 +1,109 @@
+Scope	Propellerhead Software	se.propellerheads.DMFC
+Define Group	Page	Level	Pitch	Pan	Delay	Reverb	Filter	Distort	Inactive
+Define Group	Page2	Master	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Rytmik"
+Map	device_icon		"CIRCLE_DRUMS"
+
+Map	select_device_page_1		Page=Level
+Map	select_device_page_2		Page=Pitch
+Map	select_device_page_3		Page=Pan
+Map	select_device_page_4		Page=Delay
+Map	select_device_page_5		Page=Reverb
+Map	select_device_page_6		Page=Filter
+Map	select_device_page_7		Page=Distort
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Master
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	fader_1		Drum_1_Volume			Level
+Map	fader_2		Drum_2_Volume			Level
+Map	fader_3		Drum_3_Volume			Level
+Map	fader_4		Drum_4_Volume			Level
+Map	fader_5		Drum_5_Volume			Level
+Map	fader_6		Drum_6_Volume			Level
+Map	fader_7		Drum_7_Volume			Level
+Map	fader_8		Drum_8_Volume			Level
+
+Map	fader_1		Drum_1_Pitch			Pitch
+Map	fader_2		Drum_2_Pitch			Pitch
+Map	fader_3		Drum_3_Pitch			Pitch
+Map	fader_4		Drum_4_Pitch			Pitch
+Map	fader_5		Drum_5_Pitch			Pitch
+Map	fader_6		Drum_6_Pitch			Pitch
+Map	fader_7		Drum_7_Pitch			Pitch
+Map	fader_8		Drum_8_Pitch			Pitch
+
+Map	fader_1		Drum_1_Pan			Pan
+Map	fader_2		Drum_2_Pan			Pan
+Map	fader_3		Drum_3_Pan			Pan
+Map	fader_4		Drum_4_Pan			Pan
+Map	fader_5		Drum_5_Pan			Pan
+Map	fader_6		Drum_6_Pan			Pan
+Map	fader_7		Drum_7_Pan			Pan
+Map	fader_8		Drum_8_Pan			Pan
+
+Map	fader_1		Drum_1_Delay_Amount			Delay
+Map	fader_2		Drum_2_Delay_Amount			Delay
+Map	fader_3		Drum_3_Delay_Amount			Delay
+Map	fader_4		Drum_4_Delay_Amount			Delay
+Map	fader_5		Drum_5_Delay_Amount			Delay
+Map	fader_6		Drum_6_Delay_Amount			Delay
+Map	fader_7		Drum_7_Delay_Amount			Delay
+Map	fader_8		Drum_8_Delay_Amount			Delay
+
+Map	fader_1		Drum_1_Reverb_Amount			Reverb
+Map	fader_2		Drum_2_Reverb_Amount			Reverb
+Map	fader_3		Drum_3_Reverb_Amount			Reverb
+Map	fader_4		Drum_4_Reverb_Amount			Reverb
+Map	fader_5		Drum_5_Reverb_Amount			Reverb
+Map	fader_6		Drum_6_Reverb_Amount			Reverb
+Map	fader_7		Drum_7_Reverb_Amount			Reverb
+Map	fader_8		Drum_8_Reverb_Amount			Reverb
+
+Map	fader_1		Drum_1_Hi_Cut_Freq			Filter
+Map	fader_2		Drum_2_Hi_Cut_Freq			Filter
+Map	fader_3		Drum_3_Hi_Cut_Freq			Filter
+Map	fader_4		Drum_4_Hi_Cut_Freq			Filter
+Map	fader_5		Drum_5_Hi_Cut_Freq			Filter
+Map	fader_6		Drum_6_Hi_Cut_Freq			Filter
+Map	fader_7		Drum_7_Hi_Cut_Freq			Filter
+Map	fader_8		Drum_8_Hi_Cut_Freq			Filter
+
+Map	device_encoder_1		Drum_1_Lo_Cut_Freq			Filter
+Map	device_encoder_2		Drum_2_Lo_Cut_Freq			Filter
+Map	device_encoder_3		Drum_3_Lo_Cut_Freq			Filter
+Map	device_encoder_4		Drum_4_Lo_Cut_Freq			Filter
+Map	device_encoder_5		Drum_5_Lo_Cut_Freq			Filter
+Map	device_encoder_6		Drum_6_Lo_Cut_Freq			Filter
+Map	device_encoder_7		Drum_7_Lo_Cut_Freq			Filter
+Map	device_encoder_8		Drum_8_Lo_Cut_Freq			Filter
+
+Map	fader_1		Drum_1_Dist_Drive			Distort
+Map	fader_2		Drum_2_Dist_Drive			Distort
+Map	fader_3		Drum_3_Dist_Drive			Distort
+Map	fader_4		Drum_4_Dist_Drive			Distort
+Map	fader_5		Drum_5_Dist_Drive			Distort
+Map	fader_6		Drum_6_Dist_Drive			Distort
+Map	fader_7		Drum_7_Dist_Drive			Distort
+Map	fader_8		Drum_8_Dist_Drive			Distort
+
+Map	device_encoder_1		Master_Filter			Master
+Map	device_encoder_2		Master_Pitch			Master
+Map	device_encoder_3		Master_Delay			Master
+Map	device_encoder_4		Master_Reverb			Master
+Map	device_encoder_5		Master_Decay			Master
+Map	device_encoder_6		Master_Distortion			Master
+Map	device_encoder_7		Compressor_Ratio			Master
+Map	device_encoder_8		Compressor_Threshold			Master
+
+Map	fader_1		Reverb_Decay			Master
+Map	fader_2		Reverb_HiCut			Master
+Map	fader_3		Reverb_LoCut			Master
+Map	fader_4		Delay_Time			Master
+Map	fader_5		Delay_Feedback			Master
+
+Map	fader_9		Master_Volume

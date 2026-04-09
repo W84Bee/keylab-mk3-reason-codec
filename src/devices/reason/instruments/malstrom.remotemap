@@ -1,0 +1,111 @@
+Scope	Propellerheads	Malstrom Graintable Synthesizer
+Define Group	Page	Osc A	Osc B	Filter	Mods	Wheel	Global
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Malstrom"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc A
+Map	select_device_page_2		Page=Osc B
+Map	select_device_page_3		Page=Filter
+Map	select_device_page_4		Page=Mods
+Map	select_device_page_5		Page=Wheel
+Map	select_device_page_6		Page=Global
+
+Map	device_encoder_1		Oscillator A Index			Osc A
+Map	device_encoder_2		Oscillator A Motion			Osc A
+Map	device_encoder_3		Oscillator A Octave			Osc A
+Map	device_encoder_4		Oscillator A Semi			Osc A
+Map	device_encoder_5		Oscillator A Cent			Osc A
+Map	device_encoder_6		Oscillator A Shift			Osc A
+Map	device_encoder_7		Oscillator A Gain			Osc A
+Map	device_encoder_8		Oscillator A On/Off			Osc A
+
+Map	fader_1		Oscillator A Attack			Osc A
+Map	fader_2		Oscillator A Decay			Osc A
+Map	fader_3		Oscillator A Sustain			Osc A
+Map	fader_4		Oscillator A Release			Osc A
+
+Map	device_encoder_1		Oscillator B Index			Osc B
+Map	device_encoder_2		Oscillator B Motion			Osc B
+Map	device_encoder_3		Oscillator B Octave			Osc B
+Map	device_encoder_4		Oscillator B Semi			Osc B
+Map	device_encoder_5		Oscillator B Cent			Osc B
+Map	device_encoder_6		Oscillator B Shift			Osc B
+Map	device_encoder_7		Oscillator B Gain			Osc B
+Map	device_encoder_8		Oscillator B On/Off			Osc B
+
+Map	fader_1		Oscillator B Attack			Osc B
+Map	fader_2		Oscillator B Decay			Osc B
+Map	fader_3		Oscillator B Sustain			Osc B
+Map	fader_4		Oscillator B Release			Osc B
+
+Map	device_encoder_1		Filter A Mode			Filter
+Map	device_encoder_2		Filter A Freq			Filter
+Map	device_encoder_3		Filter A Resonance			Filter
+Map	device_encoder_4		Filter B Mode			Filter
+Map	device_encoder_5		Filter B Freq			Filter
+Map	device_encoder_6		Filter B Resonance			Filter
+Map	device_encoder_7		Filter Env Amount			Filter
+Map	device_encoder_8		Filter Env Invert			Filter
+
+Map	fader_1		Filter Env Attack			Filter
+Map	fader_2		Filter Env Decay			Filter
+Map	fader_3		Filter Env Sustain			Filter
+Map	fader_4		Filter Env Release			Filter
+Map	fader_5		Filter A On/Off			Filter
+Map	fader_6		Filter B On/Off			Filter
+Map	fader_7		Filter A Env			Filter
+Map	fader_8		Filter B Env			Filter
+
+Map	device_encoder_1		Modulator A Curve			Mods
+Map	device_encoder_2		Modulator A Rate			Mods
+Map	device_encoder_3		Modulator A Target			Mods
+Map	device_encoder_4		Modulator A To Pitch			Mods
+Map	device_encoder_5		Modulator A To Index			Mods
+Map	device_encoder_6		Modulator A To Shift			Mods
+Map	device_encoder_7		Modulator B Curve			Mods
+Map	device_encoder_8		Modulator B Rate			Mods
+
+Map	fader_1		Modulator A On/Off			Mods
+Map	fader_2		Modulator A One Shot			Mods
+Map	fader_3		Modulator A Sync			Mods
+Map	fader_4		Modulator B On/Off			Mods
+Map	fader_5		Modulator B One Shot			Mods
+Map	fader_6		Modulator B Sync			Mods
+Map	fader_7		Modulator B Target			Mods
+Map	fader_8		Modulator B To Motion			Mods
+
+Map	device_encoder_1		Mod Wheel Target			Wheel
+Map	device_encoder_2		Mod Wheel To Index			Wheel
+Map	device_encoder_3		Mod Wheel To Shift			Wheel
+Map	device_encoder_4		Mod Wheel To Filter			Wheel
+Map	device_encoder_5		Mod Wheel To Modulator			Wheel
+Map	device_encoder_6		Velocity Target			Wheel
+Map	device_encoder_7		Velocity To Level A			Wheel
+Map	device_encoder_8		Velocity To Level B			Wheel
+
+Map	fader_1		Velocity To Filter Env			Wheel
+Map	fader_2		Velocity To Attack			Wheel
+Map	fader_3		Velocity To Shift			Wheel
+Map	fader_4		Velocity To Modulator			Wheel
+Map	fader_5		Mod Wheel			Wheel
+
+Map	device_encoder_1		Shaper Mode			Global
+Map	device_encoder_2		Shaper Amount			Global
+Map	device_encoder_3		Spread Amount			Global
+Map	device_encoder_4		Portamento			Global
+Map	device_encoder_5		Polyphony			Global
+Map	device_encoder_6		Pitch Bend Range			Global
+
+Map	fader_1		Shaper On/Off			Global
+Map	fader_2		Route Oscillator A To Filter B			Global
+Map	fader_3		Route Oscillator B To Filter B			Global
+Map	fader_4		Route Oscillator A To Shaper			Global
+Map	fader_5		Route Filter B To Shaper			Global
+Map	fader_6		Filter A Kbd Track			Global
+Map	fader_7		Filter B Kbd Track			Global
+Map	fader_8		Legato On/Off			Global
+
+Map	fader_9		Master Level

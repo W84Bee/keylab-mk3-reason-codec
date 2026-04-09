@@ -1,0 +1,35 @@
+Scope	Propellerheads	Neptune Pitch Adjuster
+Define Group	Page	Pitch	Transpose	Output
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Neptune"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Pitch
+Map	select_device_page_2		Page=Transpose
+Map	select_device_page_3		Page=Output
+
+Map	device_encoder_1		Enabled			Pitch
+Map	device_encoder_2		Pitch Adjust On/Off			Pitch
+Map	device_encoder_3		Correction Speed			Pitch
+Map	device_encoder_4		Preserve Expression			Pitch
+Map	device_encoder_5		Catch Zone			Pitch
+Map	device_encoder_6		Vibrato Rate			Pitch
+Map	device_encoder_7		Pitch Bend Range			Pitch
+
+Map	fader_1		Low Freq Input			Pitch
+Map	fader_2		Wide Vibrato			Pitch
+Map	fader_3		Live Mode			Pitch
+Map	fader_4		MIDI Destination			Pitch
+
+Map	device_encoder_1		Semitones			Transpose
+Map	device_encoder_2		Cent			Transpose
+Map	device_encoder_3		Formant Shift			Transpose
+Map	device_encoder_4		Scale Memory			Transpose
+
+Map	fader_1		Transpose On/Off			Transpose
+Map	fader_2		Formant On/Off			Transpose
+
+Map	device_encoder_1		Pitched Signal Level			Output
+Map	device_encoder_2		Voice Synth Level			Output

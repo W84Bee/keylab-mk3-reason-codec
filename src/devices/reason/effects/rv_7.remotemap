@@ -1,0 +1,16 @@
+Scope	Propellerheads	RV-7 Digital Reverb
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"RV-7"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Algorithm			Main
+Map	device_encoder_3		Size			Main
+Map	device_encoder_4		Decay			Main
+Map	device_encoder_5		Damping			Main
+Map	device_encoder_6		Dry/Wet			Main

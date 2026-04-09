@@ -1,0 +1,10 @@
+Rytmik = {
+		[1] = "Level",
+		[2] = "Pitch",
+		[3] = "Pan",
+		[4] = "Delay",
+		[5] = "Reverb",
+		[6] = "Filter",
+		[7] = "Distort",
+		[8] = "Master",
+	},

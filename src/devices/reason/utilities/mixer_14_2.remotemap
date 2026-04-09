@@ -1,0 +1,157 @@
+Scope	Propellerheads	Mixer 14:2
+Define Group	Page	Ch 1-8	Ch 9-14	EQ 1-8	EQ 9-14	Aux 1	Aux 2	Aux 3	Inactive
+Define Group	Page2	Aux 4	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Mixer 14:2"
+Map	device_icon		"CIRCLE_LOUDSPEAKER"
+
+Map	select_device_page_1		Page=Ch 1-8
+Map	select_device_page_2		Page=Ch 9-14
+Map	select_device_page_3		Page=EQ 1-8
+Map	select_device_page_4		Page=EQ 9-14
+Map	select_device_page_5		Page=Aux 1
+Map	select_device_page_6		Page=Aux 2
+Map	select_device_page_7		Page=Aux 3
+Map	select_device_page_inactive		Page=Inactive
+Map	select_device_page2_1		Page2=Aux 4
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	fader_1		Channel 1 Level			Ch 1-8
+Map	fader_2		Channel 2 Level			Ch 1-8
+Map	fader_3		Channel 3 Level			Ch 1-8
+Map	fader_4		Channel 4 Level			Ch 1-8
+Map	fader_5		Channel 5 Level			Ch 1-8
+Map	fader_6		Channel 6 Level			Ch 1-8
+Map	fader_7		Channel 7 Level			Ch 1-8
+Map	fader_8		Channel 8 Level			Ch 1-8
+
+Map	device_encoder_1		Channel 1 Pan			Ch 1-8
+Map	device_encoder_2		Channel 2 Pan			Ch 1-8
+Map	device_encoder_3		Channel 3 Pan			Ch 1-8
+Map	device_encoder_4		Channel 4 Pan			Ch 1-8
+Map	device_encoder_5		Channel 5 Pan			Ch 1-8
+Map	device_encoder_6		Channel 6 Pan			Ch 1-8
+Map	device_encoder_7		Channel 7 Pan			Ch 1-8
+Map	device_encoder_8		Channel 8 Pan			Ch 1-8
+
+Map	fader_1		Channel 9 Level			Ch 9-14
+Map	fader_2		Channel 10 Level			Ch 9-14
+Map	fader_3		Channel 11 Level			Ch 9-14
+Map	fader_4		Channel 12 Level			Ch 9-14
+Map	fader_5		Channel 13 Level			Ch 9-14
+Map	fader_6		Channel 14 Level			Ch 9-14
+Map	fader_7		Aux 1 Return Level			Ch 9-14
+Map	fader_8		Aux 2 Return Level			Ch 9-14
+
+Map	device_encoder_1		Channel 9 Pan			Ch 9-14
+Map	device_encoder_2		Channel 10 Pan			Ch 9-14
+Map	device_encoder_3		Channel 11 Pan			Ch 9-14
+Map	device_encoder_4		Channel 12 Pan			Ch 9-14
+Map	device_encoder_5		Channel 13 Pan			Ch 9-14
+Map	device_encoder_6		Channel 14 Pan			Ch 9-14
+Map	device_encoder_7		Aux 3 Return Level			Ch 9-14
+Map	device_encoder_8		Aux 4 Return Level			Ch 9-14
+
+Map	fader_1		Channel 1 Bass Amount			EQ 1-8
+Map	fader_2		Channel 2 Bass Amount			EQ 1-8
+Map	fader_3		Channel 3 Bass Amount			EQ 1-8
+Map	fader_4		Channel 4 Bass Amount			EQ 1-8
+Map	fader_5		Channel 5 Bass Amount			EQ 1-8
+Map	fader_6		Channel 6 Bass Amount			EQ 1-8
+Map	fader_7		Channel 7 Bass Amount			EQ 1-8
+Map	fader_8		Channel 8 Bass Amount			EQ 1-8
+
+Map	device_encoder_1		Channel 1 Treble Amount			EQ 1-8
+Map	device_encoder_2		Channel 2 Treble Amount			EQ 1-8
+Map	device_encoder_3		Channel 3 Treble Amount			EQ 1-8
+Map	device_encoder_4		Channel 4 Treble Amount			EQ 1-8
+Map	device_encoder_5		Channel 5 Treble Amount			EQ 1-8
+Map	device_encoder_6		Channel 6 Treble Amount			EQ 1-8
+Map	device_encoder_7		Channel 7 Treble Amount			EQ 1-8
+Map	device_encoder_8		Channel 8 Treble Amount			EQ 1-8
+
+Map	fader_1		Channel 9 Bass Amount			EQ 9-14
+Map	fader_2		Channel 10 Bass Amount			EQ 9-14
+Map	fader_3		Channel 11 Bass Amount			EQ 9-14
+Map	fader_4		Channel 12 Bass Amount			EQ 9-14
+Map	fader_5		Channel 13 Bass Amount			EQ 9-14
+Map	fader_6		Channel 14 Bass Amount			EQ 9-14
+
+Map	device_encoder_1		Channel 9 Treble Amount			EQ 9-14
+Map	device_encoder_2		Channel 10 Treble Amount			EQ 9-14
+Map	device_encoder_3		Channel 11 Treble Amount			EQ 9-14
+Map	device_encoder_4		Channel 12 Treble Amount			EQ 9-14
+Map	device_encoder_5		Channel 13 Treble Amount			EQ 9-14
+Map	device_encoder_6		Channel 14 Treble Amount			EQ 9-14
+
+Map	fader_1		Channel 1 Aux 1 Send			Aux 1
+Map	fader_2		Channel 2 Aux 1 Send			Aux 1
+Map	fader_3		Channel 3 Aux 1 Send			Aux 1
+Map	fader_4		Channel 4 Aux 1 Send			Aux 1
+Map	fader_5		Channel 5 Aux 1 Send			Aux 1
+Map	fader_6		Channel 6 Aux 1 Send			Aux 1
+Map	fader_7		Channel 7 Aux 1 Send			Aux 1
+Map	fader_8		Channel 8 Aux 1 Send			Aux 1
+
+Map	device_encoder_1		Channel 9 Aux 1 Send			Aux 1
+Map	device_encoder_2		Channel 10 Aux 1 Send			Aux 1
+Map	device_encoder_3		Channel 11 Aux 1 Send			Aux 1
+Map	device_encoder_4		Channel 12 Aux 1 Send			Aux 1
+Map	device_encoder_5		Channel 13 Aux 1 Send			Aux 1
+Map	device_encoder_6		Channel 14 Aux 1 Send			Aux 1
+Map	device_encoder_7		Aux 1 Return Level			Aux 1
+
+Map	fader_1		Channel 1 Aux 2 Send			Aux 2
+Map	fader_2		Channel 2 Aux 2 Send			Aux 2
+Map	fader_3		Channel 3 Aux 2 Send			Aux 2
+Map	fader_4		Channel 4 Aux 2 Send			Aux 2
+Map	fader_5		Channel 5 Aux 2 Send			Aux 2
+Map	fader_6		Channel 6 Aux 2 Send			Aux 2
+Map	fader_7		Channel 7 Aux 2 Send			Aux 2
+Map	fader_8		Channel 8 Aux 2 Send			Aux 2
+
+Map	device_encoder_1		Channel 9 Aux 2 Send			Aux 2
+Map	device_encoder_2		Channel 10 Aux 2 Send			Aux 2
+Map	device_encoder_3		Channel 11 Aux 2 Send			Aux 2
+Map	device_encoder_4		Channel 12 Aux 2 Send			Aux 2
+Map	device_encoder_5		Channel 13 Aux 2 Send			Aux 2
+Map	device_encoder_6		Channel 14 Aux 2 Send			Aux 2
+Map	device_encoder_7		Aux 2 Return Level			Aux 2
+
+Map	fader_1		Channel 1 Aux 3 Send			Aux 3
+Map	fader_2		Channel 2 Aux 3 Send			Aux 3
+Map	fader_3		Channel 3 Aux 3 Send			Aux 3
+Map	fader_4		Channel 4 Aux 3 Send			Aux 3
+Map	fader_5		Channel 5 Aux 3 Send			Aux 3
+Map	fader_6		Channel 6 Aux 3 Send			Aux 3
+Map	fader_7		Channel 7 Aux 3 Send			Aux 3
+Map	fader_8		Channel 8 Aux 3 Send			Aux 3
+
+Map	device_encoder_1		Channel 9 Aux 3 Send			Aux 3
+Map	device_encoder_2		Channel 10 Aux 3 Send			Aux 3
+Map	device_encoder_3		Channel 11 Aux 3 Send			Aux 3
+Map	device_encoder_4		Channel 12 Aux 3 Send			Aux 3
+Map	device_encoder_5		Channel 13 Aux 3 Send			Aux 3
+Map	device_encoder_6		Channel 14 Aux 3 Send			Aux 3
+Map	device_encoder_7		Aux 3 Return Level			Aux 3
+
+Map	fader_1		Channel 1 Aux 4 Send			Aux 4
+Map	fader_2		Channel 2 Aux 4 Send			Aux 4
+Map	fader_3		Channel 3 Aux 4 Send			Aux 4
+Map	fader_4		Channel 4 Aux 4 Send			Aux 4
+Map	fader_5		Channel 5 Aux 4 Send			Aux 4
+Map	fader_6		Channel 6 Aux 4 Send			Aux 4
+Map	fader_7		Channel 7 Aux 4 Send			Aux 4
+Map	fader_8		Channel 8 Aux 4 Send			Aux 4
+
+Map	device_encoder_1		Channel 9 Aux 4 Send			Aux 4
+Map	device_encoder_2		Channel 10 Aux 4 Send			Aux 4
+Map	device_encoder_3		Channel 11 Aux 4 Send			Aux 4
+Map	device_encoder_4		Channel 12 Aux 4 Send			Aux 4
+Map	device_encoder_5		Channel 13 Aux 4 Send			Aux 4
+Map	device_encoder_6		Channel 14 Aux 4 Send			Aux 4
+Map	device_encoder_7		Aux 4 Return Level			Aux 4
+
+Map	fader_9		Master Level

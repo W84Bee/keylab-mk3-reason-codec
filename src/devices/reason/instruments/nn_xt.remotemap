@@ -1,0 +1,26 @@
+Scope	Propellerheads	NN-XT Advanced Sampler
+Define Group	Page	Filter	Amp/Mod
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"NN-XT"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Amp/Mod
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Res			Filter
+Map	device_encoder_3		External Controller			Filter
+Map	device_encoder_4		External Controller Source			Filter
+
+Map	fader_1		High Quality Interpolation			Filter
+Map	fader_2		Sample			Filter
+
+Map	device_encoder_1		Amp Env Attack			Amp/Mod
+Map	device_encoder_2		Amp Env Decay			Amp/Mod
+Map	device_encoder_3		Amp Env Release			Amp/Mod
+Map	device_encoder_4		Mod Env Decay			Amp/Mod
+Map	fader_1		Mod Wheel			Amp/Mod
+
+Map	fader_9		Master Volume

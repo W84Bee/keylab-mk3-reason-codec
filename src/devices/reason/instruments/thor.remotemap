@@ -1,0 +1,143 @@
+Scope	Propellerheads	Thor Polysonic Synthesizer
+Define Group	Page	Osc 1	Osc 2	Osc 3	Filt 1	Filt 2	Filt 3	Env/LFO	Inactive
+Define Group	Page2	FX/Seq	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Thor"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc 1
+Map	select_device_page_2		Page=Osc 2
+Map	select_device_page_3		Page=Osc 3
+Map	select_device_page_4		Page=Filt 1
+Map	select_device_page_5		Page=Filt 2
+Map	select_device_page_6		Page=Filt 3
+Map	select_device_page_7		Page=Env/LFO
+Map	select_device_page_inactive		Page=Inactive
+Map	select_device_page2_1		Page2=FX/Seq
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Osc 1 Type			Osc 1
+Map	device_encoder_2		Osc 1 Oct			Osc 1
+Map	device_encoder_3		Osc 1 Semi			Osc 1
+Map	device_encoder_4		Osc 1 Tune			Osc 1
+Map	device_encoder_5		Osc 1 Kbd			Osc 1
+Map	device_encoder_6		Osc 1 Mod			Osc 1
+Map	device_encoder_7		Osc 1 And 2 Level			Osc 1
+Map	device_encoder_8		Osc 1 And 2 Balance			Osc 1
+
+Map	fader_1		Osc 1 AM From Osc 2			Osc 1
+Map	fader_2		Osc 1 To Filter 1 Enable			Osc 1
+Map	fader_3		Osc 1 To Filter 2 Enable			Osc 1
+
+Map	device_encoder_1		Osc 2 Type			Osc 2
+Map	device_encoder_2		Osc 2 Oct			Osc 2
+Map	device_encoder_3		Osc 2 Semi			Osc 2
+Map	device_encoder_4		Osc 2 Tune			Osc 2
+Map	device_encoder_5		Osc 2 Kbd			Osc 2
+Map	device_encoder_6		Osc 2 Mod			Osc 2
+Map	device_encoder_7		Osc 2 Sync BW			Osc 2
+Map	device_encoder_8		Portamento			Osc 2
+
+Map	fader_1		Osc 2 Sync To Osc 1			Osc 2
+Map	fader_2		Osc 2 To Filter 1 Enable			Osc 2
+Map	fader_3		Osc 2 To Filter 2 Enable			Osc 2
+Map	fader_4		Polyphony			Osc 2
+Map	fader_5		Release Polyphony			Osc 2
+Map	fader_6		Key Mode			Osc 2
+Map	fader_7		Portamento Mode			Osc 2
+
+Map	device_encoder_1		Osc 3 Type			Osc 3
+Map	device_encoder_2		Osc 3 Oct			Osc 3
+Map	device_encoder_3		Osc 3 Semi			Osc 3
+Map	device_encoder_4		Osc 3 Tune			Osc 3
+Map	device_encoder_5		Osc 3 Kbd			Osc 3
+Map	device_encoder_6		Osc 3 Mod			Osc 3
+Map	device_encoder_7		Osc 3 Sync BW			Osc 3
+Map	device_encoder_8		Osc 3 Level			Osc 3
+
+Map	fader_1		Osc 3 Sync To Osc 1			Osc 3
+Map	fader_2		Osc 3 To Filter 1 Enable			Osc 3
+Map	fader_3		Osc 3 To Filter 2 Enable			Osc 3
+Map	fader_4		Rotary 1			Osc 3
+Map	fader_5		Rotary 2			Osc 3
+Map	fader_6		Button 1			Osc 3
+Map	fader_7		Button 2			Osc 3
+
+Map	device_encoder_1		Filter 1 Type			Filt 1
+Map	device_encoder_2		Filter 1 Freq			Filt 1
+Map	device_encoder_3		Filter 1 Res			Filt 1
+Map	device_encoder_4		Filter 1 Env Amount			Filt 1
+Map	device_encoder_5		Filter 1 Velocity			Filt 1
+Map	device_encoder_6		Filter 1 Kbd			Filt 1
+Map	device_encoder_7		Filter 1 Drive			Filt 1
+Map	device_encoder_8		Amplifier Pan			Filt 1
+
+Map	fader_1		Filter 1 Env Invert			Filt 1
+Map	fader_2		Filter 1 Self Osc			Filt 1
+
+Map	device_encoder_1		Filter 2 Type			Filt 2
+Map	device_encoder_2		Filter 2 Freq			Filt 2
+Map	device_encoder_3		Filter 2 Res			Filt 2
+Map	device_encoder_4		Filter 2 Env Amount			Filt 2
+Map	device_encoder_5		Filter 2 Velocity			Filt 2
+Map	device_encoder_6		Filter 2 Kbd			Filt 2
+Map	device_encoder_7		Filter 2 Drive			Filt 2
+Map	device_encoder_8		Amplifier Gain			Filt 2
+
+Map	fader_1		Filter 2 Env Invert			Filt 2
+Map	fader_2		Filter 2 Self Osc			Filt 2
+Map	fader_3		Filter2ToAmplifier Enable			Filt 2
+
+Map	device_encoder_1		Filter 3 Type			Filt 3
+Map	device_encoder_2		Filter 3 Freq			Filt 3
+Map	device_encoder_3		Filter 3 Res			Filt 3
+Map	device_encoder_4		Filter 3 Global Env Amount			Filt 3
+Map	device_encoder_5		Filter 3 Velocity			Filt 3
+Map	device_encoder_6		Filter 3 Kbd			Filt 3
+Map	device_encoder_7		Filter 3 Drive			Filt 3
+Map	device_encoder_8		Amplifier Velocity			Filt 3
+
+Map	fader_1		Filter 3 Global Env Invert			Filt 3
+Map	fader_2		Filter 3 Self Osc			Filt 3
+Map	fader_3		Shaper On			Filt 3
+Map	fader_4		Shaper Output Dest			Filt 3
+
+Map	device_encoder_1		Amp Env Attack			Env/LFO
+Map	device_encoder_2		Amp Env Decay			Env/LFO
+Map	device_encoder_3		Amp Env Sustain			Env/LFO
+Map	device_encoder_4		Amp Env Release			Env/LFO
+Map	device_encoder_5		LFO 1 Rate			Env/LFO
+Map	device_encoder_6		LFO 1 Delay			Env/LFO
+Map	device_encoder_7		LFO 2 Rate			Env/LFO
+Map	device_encoder_8		LFO 2 Delay			Env/LFO
+
+Map	fader_1		LFO 1 CIRCLE_KEYS			Env/LFO
+Map	fader_2		LFO 1 KbdFollow			Env/LFO
+Map	fader_3		LFO 1 Key Sync			Env/LFO
+Map	fader_4		LFO 1 Tempo Sync			Env/LFO
+Map	fader_5		LFO 2 CIRCLE_KEYS			Env/LFO
+Map	fader_6		LFO 2 Key Sync			Env/LFO
+Map	fader_7		LFO 2 Tempo Sync			Env/LFO
+Map	fader_8		Mod Wheel			Env/LFO
+
+Map	device_encoder_1		Chorus Rate			FX/Seq
+Map	device_encoder_2		Chorus Amt			FX/Seq
+Map	device_encoder_3		Chorus Delay			FX/Seq
+Map	device_encoder_4		Delay Rate			FX/Seq
+Map	device_encoder_5		Delay Amt			FX/Seq
+Map	device_encoder_6		Delay Time			FX/Seq
+Map	device_encoder_7		Delay Feedback			FX/Seq
+Map	device_encoder_8		Step Sequencer Rate			FX/Seq
+
+Map	fader_1		Chorus On			FX/Seq
+Map	fader_2		Chorus Feedback			FX/Seq
+Map	fader_3		Chorus Dry Wet			FX/Seq
+Map	fader_4		Delay On			FX/Seq
+Map	fader_5		Delay Sync			FX/Seq
+Map	fader_6		Delay Dry Wet			FX/Seq
+Map	fader_7		Step Sequencer Run			FX/Seq
+Map	fader_8		Step Sequencer Step Count			FX/Seq
+
+Map	fader_9		Master Level

@@ -1,0 +1,59 @@
+Scope	Propellerhead Software	se.propellerheads.ElectricBass
+Define Group	Page	Play	Tone	Comp	Drive	Chorus	Reamp
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Electric Bass"
+Map	device_icon		"CIRCLE_GUITAR"
+
+Map	select_device_page_1		Page=Play
+Map	select_device_page_2		Page=Tone
+Map	select_device_page_3		Page=Comp
+Map	select_device_page_4		Page=Drive
+Map	select_device_page_5		Page=Chorus
+Map	select_device_page_6		Page=Reamp
+
+Map	device_encoder_1		Randomness			Play
+Map	device_encoder_2		Source Mix			Play
+Map	device_encoder_3		Pickup Mix			Play
+Map	device_encoder_4		Amp & Mic			Play
+Map	device_encoder_5		Bass			Play
+Map	device_encoder_6		Volume			Play
+
+Map	fader_1		Hammer On			Play
+Map	fader_2		Glissando			Play
+
+Map	device_encoder_1		EQ Band 1			Tone
+Map	device_encoder_2		EQ Band 2			Tone
+Map	device_encoder_3		EQ Band 3			Tone
+Map	device_encoder_4		EQ Band 4			Tone
+Map	device_encoder_5		EQ Band 5			Tone
+Map	device_encoder_6		EQ Gain			Tone
+
+Map	fader_1		EQ On/Off			Tone
+
+Map	device_encoder_1		Compressor Attack			Comp
+Map	device_encoder_2		Compressor Sustain			Comp
+Map	device_encoder_3		Compressor Level			Comp
+
+Map	fader_1		Compressor On/Off			Comp
+
+Map	device_encoder_1		Drive Dist Dist			Drive
+Map	device_encoder_2		Drive Dist Tone			Drive
+Map	device_encoder_3		Drive Dist Level			Drive
+
+Map	fader_1		Drive Dist On/Off			Drive
+
+Map	device_encoder_1		Chorus Rate			Chorus
+Map	device_encoder_2		Chorus Depth			Chorus
+Map	device_encoder_3		Chorus Level			Chorus
+
+Map	fader_1		Chorus On/Off			Chorus
+
+Map	device_encoder_1		Reamp Gain			Reamp
+Map	device_encoder_2		Reamp Bass			Reamp
+Map	device_encoder_3		Reamp Mid			Reamp
+Map	device_encoder_4		Reamp Treble			Reamp
+
+Map	fader_1		Reamp On/Off			Reamp
+Map	fader_2		Reamp Pre Effects			Reamp

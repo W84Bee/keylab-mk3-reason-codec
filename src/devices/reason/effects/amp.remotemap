@@ -1,0 +1,24 @@
+Scope	Propellerhead Software	se.propellerheads.ReasonAmp
+Define Group	Page	Amp	Tone
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Amp"
+Map	device_icon		"CIRCLE_GUITAR"
+
+Map	select_device_page_1		Page=Amp
+Map	select_device_page_2		Page=Tone
+
+Map	device_encoder_1		Enabled			Amp
+Map	device_encoder_2		Amp Switch			Amp
+Map	device_encoder_3		Cab Switch			Amp
+Map	device_encoder_4		Gate			Amp
+Map	device_encoder_5		Gain			Amp
+Map	device_encoder_6		Poweramp Gain			Amp
+Map	device_encoder_7		Volume			Amp
+
+Map	fader_1		Boost			Amp
+
+Map	device_encoder_1		Bass			Tone
+Map	device_encoder_2		Mid			Tone
+Map	device_encoder_3		Treble			Tone

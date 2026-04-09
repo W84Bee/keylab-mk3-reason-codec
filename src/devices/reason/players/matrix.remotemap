@@ -1,0 +1,32 @@
+Scope	Propellerheads	Matrix Pattern Sequencer
+Define Group	Page	Main	Select
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Matrix"
+Map	device_icon		"CIRCLE_CONTROLLER"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=Select
+
+Map	device_encoder_1		Pattern Select			Main
+Map	device_encoder_2		Pattern Select in Bank			Main
+Map	device_encoder_3		Bank Select			Main
+Map	device_encoder_4		Resolution			Main
+
+Map	fader_1		Pattern Enable			Main
+Map	fader_2		Run			Main
+
+Map	fader_1		Pattern 1			Select
+Map	fader_2		Pattern 2			Select
+Map	fader_3		Pattern 3			Select
+Map	fader_4		Pattern 4			Select
+Map	fader_5		Pattern 5			Select
+Map	fader_6		Pattern 6			Select
+Map	fader_7		Pattern 7			Select
+Map	fader_8		Pattern 8			Select
+
+Map	device_encoder_1		Bank A			Select
+Map	device_encoder_2		Bank B			Select
+Map	device_encoder_3		Bank C			Select
+Map	device_encoder_4		Bank D			Select

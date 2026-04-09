@@ -1,0 +1,38 @@
+Scope	Propellerhead Software	se.propellerheads.ChannelEQ
+Define Group	Page	Filters	Low	Mid	High
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Channel EQ"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Filters
+Map	select_device_page_2		Page=Low
+Map	select_device_page_3		Page=Mid
+Map	select_device_page_4		Page=High
+
+Map	device_encoder_1		Enabled			Filters
+Map	device_encoder_2		HPF Frequency			Filters
+Map	device_encoder_3		LPF Frequency			Filters
+Map	device_encoder_4		Gain			Filters
+
+Map	fader_1		HPF On			Filters
+Map	fader_2		LPF On			Filters
+Map	fader_3		E Mode On			Filters
+
+Map	device_encoder_1		LF Frequency			Low
+Map	device_encoder_2		LF Gain			Low
+
+Map	fader_1		LF Bell On			Low
+
+Map	device_encoder_1		LMF Frequency			Mid
+Map	device_encoder_2		LMF Gain			Mid
+Map	device_encoder_3		LMF Q			Mid
+Map	device_encoder_4		HMF Frequency			Mid
+Map	device_encoder_5		HMF Gain			Mid
+Map	device_encoder_6		HMF Q			Mid
+
+Map	device_encoder_1		HF Frequency			High
+Map	device_encoder_2		HF Gain			High
+
+Map	fader_1		HF Bell On			High

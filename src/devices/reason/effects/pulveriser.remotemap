@@ -1,0 +1,42 @@
+Scope	Propellerheads	Pulveriser
+Define Group	Page	Comp	Filter	Tremor	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Pulveriser"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Comp
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=Tremor
+Map	select_device_page_4		Page=Mix
+
+Map	device_encoder_1		Squash			Comp
+Map	device_encoder_2		Release			Comp
+Map	device_encoder_3		Dirt			Comp
+Map	device_encoder_4		Tone			Comp
+Map	device_encoder_5		Routing			Comp
+
+Map	device_encoder_1		Filter Frequency			Filter
+Map	device_encoder_2		Peak			Filter
+Map	device_encoder_3		Filter Mode			Filter
+Map	device_encoder_4		Tremor to Frequency			Filter
+Map	device_encoder_5		Follower to Frequency			Filter
+Map	device_encoder_6		Follower Threshold			Filter
+Map	device_encoder_7		Follower Attack			Filter
+Map	device_encoder_8		Follower Release			Filter
+
+Map	fader_1		Follower Trig			Filter
+
+Map	device_encoder_1		Tremor Rate			Tremor
+Map	device_encoder_2		Tremor Waveform			Tremor
+Map	device_encoder_3		Tremor Lag			Tremor
+Map	device_encoder_4		Follower to Rate			Tremor
+Map	device_encoder_5		Tremor to Volume			Tremor
+
+Map	fader_1		Sync			Tremor
+Map	fader_2		Tremor Spread			Tremor
+
+Map	device_encoder_1		Blend			Mix
+Map	device_encoder_2		Volume			Mix
+Map	device_encoder_3		Enabled			Mix

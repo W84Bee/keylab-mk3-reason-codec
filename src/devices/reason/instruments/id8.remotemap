@@ -1,0 +1,32 @@
+Scope	Propellerheads	ID8 Instrument Device
+Define Group	Page	Browse	Sounds	Params
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"ID8"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Browse
+Map	select_device_page_2		Page=Sounds
+Map	select_device_page_3		Page=Params
+
+Map	device_encoder_1		Category			Browse
+Map	device_encoder_2		Sound			Browse
+Map	device_encoder_3		Preset			Browse
+
+Map	fader_1		Select Previous Category			Browse
+Map	fader_2		Select Next Category			Browse
+Map	fader_3		Select Previous Sound			Browse
+Map	fader_4		Select Next Sound			Browse
+Map	fader_5		Select Previous Preset			Browse
+Map	fader_6		Select Next Preset			Browse
+
+Map	fader_1		Sound A			Sounds
+Map	fader_2		Sound B			Sounds
+Map	fader_3		Sound C			Sounds
+Map	fader_4		Sound D			Sounds
+
+Map	device_encoder_1		Parameter 1			Params
+Map	device_encoder_2		Parameter 2			Params
+
+Map	fader_9		Volume

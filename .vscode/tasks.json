@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build DAW codec",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\build_reason_remote.ps1",
+        "-SourceRootRelative",
+        ".\\src\\daw",
+        "-OutputFileRelative",
+        ".\\dist\\Remote\\Codecs\\Lua Codecs\\Arturia\\KeyLab 88 mk3 DAW.lua"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build MIDI codec",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\build_reason_remote.ps1",
+        "-SourceRootRelative",
+        ".\\src\\midi",
+        "-OutputFileRelative",
+        ".\\dist\\Remote\\Codecs\\Lua Codecs\\Arturia\\KeyLab 88 mk3 MIDI.lua"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

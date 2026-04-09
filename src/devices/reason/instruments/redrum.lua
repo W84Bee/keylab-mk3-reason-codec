@@ -1,0 +1,12 @@
+Redrum = {
+		[1] = "Level",
+		[2] = "Pan",
+		[3] = "Send 1",
+		[4] = "Send 2",
+		[5] = "Pitch",
+		[6] = "Length",
+		[7] = "VelLvl",
+		[8] = "Special",
+		[9] = "Pattern",
+		[10] = "Select",
+	},

@@ -1,0 +1,32 @@
+Scope	Propellerheads	RV7000 Advanced Reverb
+Define Group	Page	Main	Soft 1-4	Soft 5-8
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"RV7000"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=Soft 1-4
+Map	select_device_page_3		Page=Soft 5-8
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Dry/Wet			Main
+Map	device_encoder_3		Decay			Main
+Map	device_encoder_4		HF Damp			Main
+Map	device_encoder_5		Hi EQ			Main
+Map	device_encoder_6		Edit Mode			Main
+
+Map	fader_1		Gate On/Off			Main
+Map	fader_2		EQ On/Off			Main
+Map	fader_3		Sample			Main
+
+Map	device_encoder_1		Soft Knob 1			Soft 1-4
+Map	device_encoder_2		Soft Knob 2			Soft 1-4
+Map	device_encoder_3		Soft Knob 3			Soft 1-4
+Map	device_encoder_4		Soft Knob 4			Soft 1-4
+
+Map	device_encoder_1		Soft Knob 5			Soft 5-8
+Map	device_encoder_2		Soft Knob 6			Soft 5-8
+Map	device_encoder_3		Soft Knob 7			Soft 5-8
+Map	device_encoder_4		Soft Knob 8			Soft 5-8

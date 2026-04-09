@@ -1,0 +1,66 @@
+Scope	Propellerheads	Dr.REX Loop Player
+Define Group	Page	Loop	Filter	AmpEnv	Mod
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Dr.OctoRex"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Loop
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=AmpEnv
+Map	select_device_page_4		Page=Mod
+
+Map	device_encoder_1		Selected Loop Slot			Loop
+Map	device_encoder_2		Selected Loop in Editor			Loop
+Map	device_encoder_3		Trigger Next Setting			Loop
+Map	device_encoder_4		Notes to Slot			Loop
+Map	device_encoder_5		Loop Level			Loop
+Map	device_encoder_6		Loop Transpose			Loop
+
+Map	fader_1		Run			Loop
+Map	fader_2		Enable Loop Playback			Loop
+Map	fader_3		Follow Loop Playback			Loop
+Map	fader_4		Select Loop 1			Loop
+Map	fader_5		Select Loop 2			Loop
+Map	fader_6		Select Loop 3			Loop
+Map	fader_7		Select Loop 4			Loop
+Map	fader_8		Select Loop 5			Loop
+
+Map	device_encoder_1		Filter On/Off			Filter
+Map	device_encoder_2		Filter Mode			Filter
+Map	device_encoder_3		Filter Freq			Filter
+Map	device_encoder_4		Filter Res			Filter
+Map	device_encoder_5		Filter Env Amount			Filter
+
+Map	fader_1		Filter Env Attack			Filter
+Map	fader_2		Filter Env Decay			Filter
+Map	fader_3		Filter Env Sustain			Filter
+Map	fader_4		Filter Env Release			Filter
+
+Map	device_encoder_1		Amp Env Attack			AmpEnv
+Map	device_encoder_2		Amp Env Decay			AmpEnv
+Map	device_encoder_3		Amp Env Sustain			AmpEnv
+Map	device_encoder_4		Amp Env Release			AmpEnv
+
+Map	fader_1		Master Level			AmpEnv
+
+Map	device_encoder_1		Osc Octave			Mod
+Map	device_encoder_2		Transpose			Mod
+Map	device_encoder_3		Osc Fine Tune			Mod
+Map	device_encoder_4		Osc Env Amount			Mod
+Map	device_encoder_5		LFO1 Rate			Mod
+Map	device_encoder_6		LFO1 Amount			Mod
+Map	device_encoder_7		LFO1 Wave			Mod
+Map	device_encoder_8		LFO1 Dest			Mod
+
+Map	fader_1		Polyphony			Mod
+Map	fader_2		Low Bandwidth On/Off			Mod
+Map	fader_3		High Quality Interpolation			Mod
+Map	fader_4		Filter Freq Mod Wheel Amount			Mod
+Map	fader_5		Filter Res Mod Wheel Amount			Mod
+Map	fader_6		Filter Decay Mod Wheel Amount			Mod
+Map	fader_7		Pitch Bend Range			Mod
+Map	fader_8		LFO Sync Enable			Mod
+
+Map	fader_9		Master Level

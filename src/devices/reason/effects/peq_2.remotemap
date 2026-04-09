@@ -1,0 +1,19 @@
+Scope	Propellerheads	PEQ-2 Two Band Parametric EQ
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"PEQ-2"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Filter A Freq			Main
+Map	device_encoder_3		Filter A Q			Main
+Map	device_encoder_4		Filter A Gain			Main
+Map	device_encoder_5		Filter B Freq			Main
+Map	device_encoder_6		Filter B Q			Main
+Map	device_encoder_7		Filter B Gain			Main
+
+Map	fader_1		Filter B On/Off			Main

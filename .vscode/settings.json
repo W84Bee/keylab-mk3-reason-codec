@@ -1,0 +1,20 @@
+{
+  "editor.insertSpaces": false,
+  "emeraldwalk.runonsave": {
+    "autoClearConsole": true,
+    "message": "*** Compiling Remote Files ***",
+    "messageAfter": "*** Copied to Reason ***",
+    "commands": [
+      {
+        "match": ".*(src\\\\|scripts\\\\build_reason_remote\\.ps1$|\\.vscode\\\\settings\\.json$)",
+        "cmd": "powershell.exe -ExecutionPolicy Bypass -File \"${workspaceFolder}\\scripts\\build_reason_remote.ps1\"",
+        "isAsync": false
+      },
+      {
+        "match": ".*/(src/|scripts/build_reason_remote\\.sh$|\\.vscode/settings\\.json$)",
+        "cmd": "bash \"${workspaceFolder}/scripts/build_reason_remote.sh\"",
+        "isAsync": false
+      }
+    ]
+  }
+}

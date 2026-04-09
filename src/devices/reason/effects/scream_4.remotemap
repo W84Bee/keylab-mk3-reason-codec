@@ -1,0 +1,35 @@
+Scope	Propellerheads	Scream 4 Distortion
+Define Group	Page	Damage	Cut	Body	Level
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Scream 4"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Damage
+Map	select_device_page_2		Page=Cut
+Map	select_device_page_3		Page=Body
+Map	select_device_page_4		Page=Level
+
+Map	device_encoder_1		Enabled			Damage
+Map	device_encoder_2		Damage Control			Damage
+Map	device_encoder_3		Damage Type			Damage
+Map	device_encoder_4		Parameter 1			Damage
+Map	device_encoder_5		Parameter 2			Damage
+
+Map	fader_1		Damage On/Off			Damage
+
+Map	device_encoder_1		Cut Lo			Cut
+Map	device_encoder_2		Cut Mid			Cut
+Map	device_encoder_3		Cut Hi			Cut
+
+Map	fader_1		Cut On/Off			Cut
+
+Map	device_encoder_1		Body Resonance			Body
+Map	device_encoder_2		Body Scale			Body
+Map	device_encoder_3		Body Auto			Body
+Map	device_encoder_4		Body Type			Body
+
+Map	fader_1		Body On/Off			Body
+
+Map	device_encoder_1		Master Level			Level

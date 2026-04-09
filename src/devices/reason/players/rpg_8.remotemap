@@ -1,0 +1,63 @@
+Scope	Propellerheads	RPG-8 Monophonic Arpeggiator
+Define Group	Page	Main	Octave	Pattern	Steps
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"RPG-8"
+Map	device_icon		"CIRCLE_CONTROLLER"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=Octave
+Map	select_device_page_3		Page=Pattern
+Map	select_device_page_4		Page=Steps
+
+Map	device_encoder_1		Mode			Main
+Map	device_encoder_2		Insert			Main
+Map	device_encoder_3		Octave			Main
+Map	device_encoder_4		Gate Length			Main
+Map	device_encoder_5		Velocity/Manual			Main
+Map	device_encoder_6		Rate			Main
+Map	device_encoder_7		Octave Shift			Main
+
+Map	fader_1		Arpeggiator Enable			Main
+Map	fader_2		Single Note Repeat			Main
+Map	fader_3		Sync			Main
+Map	fader_4		Shuffle			Main
+Map	fader_5		Hold			Main
+Map	fader_6		Manual Velocity			Main
+
+Map	fader_1		Octave 1			Octave
+Map	fader_2		Octave 2			Octave
+Map	fader_3		Octave 3			Octave
+Map	fader_4		Octave 4			Octave
+Map	fader_5		Octave Shift Down			Octave
+Map	fader_6		Octave Shift Up			Octave
+
+Map	fader_1		Insert Off			Pattern
+Map	fader_2		Insert Low			Pattern
+Map	fader_3		Insert High			Pattern
+Map	fader_4		Insert 3-1			Pattern
+Map	fader_5		Insert 4-2			Pattern
+Map	fader_6		Pattern Enable			Pattern
+Map	fader_7		Pattern Length Down			Pattern
+Map	fader_8		Pattern Length Up			Pattern
+
+Map	device_encoder_1		Pattern Step Count			Pattern
+
+Map	fader_1		Pattern Step 1			Steps
+Map	fader_2		Pattern Step 2			Steps
+Map	fader_3		Pattern Step 3			Steps
+Map	fader_4		Pattern Step 4			Steps
+Map	fader_5		Pattern Step 5			Steps
+Map	fader_6		Pattern Step 6			Steps
+Map	fader_7		Pattern Step 7			Steps
+Map	fader_8		Pattern Step 8			Steps
+
+Map	device_encoder_1		Pattern Step 9			Steps
+Map	device_encoder_2		Pattern Step 10			Steps
+Map	device_encoder_3		Pattern Step 11			Steps
+Map	device_encoder_4		Pattern Step 12			Steps
+Map	device_encoder_5		Pattern Step 13			Steps
+Map	device_encoder_6		Pattern Step 14			Steps
+Map	device_encoder_7		Pattern Step 15			Steps
+Map	device_encoder_8		Pattern Step 16			Steps

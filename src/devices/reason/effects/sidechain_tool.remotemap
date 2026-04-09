@@ -1,0 +1,49 @@
+Scope	Propellerhead Software	se.propellerheads.SidechainTool
+Define Group	Page	Curve	Trigger	Detect	Output
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Sidechain Tool"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Curve
+Map	select_device_page_2		Page=Trigger
+Map	select_device_page_3		Page=Detect
+Map	select_device_page_4		Page=Output
+
+Map	device_encoder_1		Enabled			Curve
+Map	device_encoder_2		Rate			Curve
+Map	device_encoder_3		Attack Time			Curve
+Map	device_encoder_4		Attack Shape			Curve
+Map	device_encoder_5		Hold Time			Curve
+Map	device_encoder_6		Release Time			Curve
+Map	device_encoder_7		Release Shape			Curve
+Map	device_encoder_8		Slide			Curve
+
+Map	fader_1		Ducking Amount			Curve
+
+Map	device_encoder_1		Trig Threshold			Trigger
+Map	device_encoder_2		Trig MIDI Note			Trigger
+
+Map	fader_1		Trigger Mode			Trigger
+Map	fader_2		Trig All Notes			Trigger
+Map	fader_3		Trig			Trigger
+Map	fader_4		Learn Mode			Trigger
+
+Map	device_encoder_1		Sidechain Gain			Detect
+Map	device_encoder_2		Sidechain Lo Cut			Detect
+Map	device_encoder_3		Sidechain Hi Cut			Detect
+Map	device_encoder_4		Sidechain Threshold			Detect
+Map	device_encoder_5		Sidechain Attack			Detect
+Map	device_encoder_6		Sidechain Release			Detect
+Map	device_encoder_7		Ratio			Detect
+
+Map	fader_1		Sidechain Solo			Detect
+Map	fader_2		Send Mode			Detect
+
+Map	device_encoder_1		X-Over Frequency			Output
+Map	device_encoder_2		Effect Mode			Output
+Map	device_encoder_3		Master Volume			Output
+
+Map	fader_1		Band Mode			Output
+Map	fader_2		Band Select			Output

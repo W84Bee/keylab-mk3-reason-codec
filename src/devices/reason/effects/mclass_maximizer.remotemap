@@ -1,0 +1,21 @@
+Scope	Propellerheads	MClass Maximizer
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"MClass Maximizer"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Input Gain			Main
+Map	device_encoder_3		Attack Speed			Main
+Map	device_encoder_4		Release Speed			Main
+Map	device_encoder_5		Output Gain			Main
+Map	device_encoder_6		Soft Clip Amount			Main
+
+Map	fader_1		Limiter Enable			Main
+Map	fader_2		Look Ahead Enable			Main
+Map	fader_3		Soft Clip Enable			Main
+Map	fader_4		Output Level Meter Mode			Main

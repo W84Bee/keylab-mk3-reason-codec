@@ -1,0 +1,60 @@
+Scope	Propellerheads	BV512 Digital Vocoder
+Define Group	Page	Main	Band 1-8	Band 9-16	Band 17-24	Band 25-32
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"BV512"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=Band 1-8
+Map	select_device_page_3		Page=Band 9-16
+Map	select_device_page_4		Page=Band 17-24
+Map	select_device_page_5		Page=Band 25-32
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Band Count			Main
+Map	device_encoder_3		HF Emphasis			Main
+Map	device_encoder_4		Shift			Main
+Map	device_encoder_5		Attack			Main
+Map	device_encoder_6		Decay			Main
+Map	device_encoder_7		Dry/Wet			Main
+
+Map	fader_1		Vocoder/Equalizer			Main
+Map	fader_2		Hold			Main
+
+Map	fader_1		Band Level 1			Band 1-8
+Map	fader_2		Band Level 2			Band 1-8
+Map	fader_3		Band Level 3			Band 1-8
+Map	fader_4		Band Level 4			Band 1-8
+Map	fader_5		Band Level 5			Band 1-8
+Map	fader_6		Band Level 6			Band 1-8
+Map	fader_7		Band Level 7			Band 1-8
+Map	fader_8		Band Level 8			Band 1-8
+
+Map	fader_1		Band Level 9			Band 9-16
+Map	fader_2		Band Level 10			Band 9-16
+Map	fader_3		Band Level 11			Band 9-16
+Map	fader_4		Band Level 12			Band 9-16
+Map	fader_5		Band Level 13			Band 9-16
+Map	fader_6		Band Level 14			Band 9-16
+Map	fader_7		Band Level 15			Band 9-16
+Map	fader_8		Band Level 16			Band 9-16
+
+Map	fader_1		Band Level 17			Band 17-24
+Map	fader_2		Band Level 18			Band 17-24
+Map	fader_3		Band Level 19			Band 17-24
+Map	fader_4		Band Level 20			Band 17-24
+Map	fader_5		Band Level 21			Band 17-24
+Map	fader_6		Band Level 22			Band 17-24
+Map	fader_7		Band Level 23			Band 17-24
+Map	fader_8		Band Level 24			Band 17-24
+
+Map	fader_1		Band Level 25			Band 25-32
+Map	fader_2		Band Level 26			Band 25-32
+Map	fader_3		Band Level 27			Band 25-32
+Map	fader_4		Band Level 28			Band 25-32
+Map	fader_5		Band Level 29			Band 25-32
+Map	fader_6		Band Level 30			Band 25-32
+Map	fader_7		Band Level 31			Band 25-32
+Map	fader_8		Band Level 32			Band 25-32

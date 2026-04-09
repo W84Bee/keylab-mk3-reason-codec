@@ -1,0 +1,34 @@
+Scope	Propellerhead Software	se.propellerheads.ChannelDynamics
+Define Group	Page	Comp	Gate	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Channel Dynamics"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Comp
+Map	select_device_page_2		Page=Gate
+Map	select_device_page_3		Page=Mix
+
+Map	device_encoder_1		Comp Ratio			Comp
+Map	device_encoder_2		Comp Threshold			Comp
+Map	device_encoder_3		Comp Release			Comp
+
+Map	fader_1		Enabled			Comp
+Map	fader_2		Comp On			Comp
+Map	fader_3		Comp Fast On			Comp
+Map	fader_4		Comp Peak On			Comp
+
+Map	device_encoder_1		Gate Threshold			Gate
+Map	device_encoder_2		Gate Hold			Gate
+Map	device_encoder_3		Gate Release			Gate
+Map	device_encoder_4		Gate Range			Gate
+
+Map	fader_1		Gate On			Gate
+Map	fader_2		Gate Fast On			Gate
+Map	fader_3		Gate Exp On			Gate
+
+Map	device_encoder_1		Input Gain			Mix
+Map	device_encoder_2		Mix			Mix
+
+Map	fader_1		Sidechain			Mix

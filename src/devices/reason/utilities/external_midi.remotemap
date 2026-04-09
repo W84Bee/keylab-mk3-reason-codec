@@ -1,0 +1,42 @@
+Scope	Propellerhead Software	se.propellerheads.externalmidiinstrument
+Define Group	Page	Main	Assign	CV
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"External MIDI"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=Assign
+Map	select_device_page_3		Page=CV
+
+Map	device_encoder_1		MIDI Channel			Main
+Map	device_encoder_2		Program Change			Main
+
+Map	fader_1		Program Change On/Off			Main
+Map	fader_2		MIDI Mute			Main
+Map	fader_3		MIDI Panic			Main
+Map	fader_4		Previous MIDI Program			Main
+Map	fader_5		Next MIDI Program			Main
+Map	fader_6		Previous MIDI Channel			Main
+Map	fader_7		Next MIDI Channel			Main
+
+Map	device_encoder_1		CC Assignment			Assign
+Map	device_encoder_2		CC Assignment 2			Assign
+Map	device_encoder_3		CC Assignment 3			Assign
+Map	device_encoder_4		CC Assignment 4			Assign
+Map	device_encoder_5		CC Assignment 5			Assign
+Map	device_encoder_6		CC Assignment 6			Assign
+Map	device_encoder_7		CC Assignment 7			Assign
+Map	device_encoder_8		CC Assignment 8			Assign
+
+Map	device_encoder_1		CV Scale 1			CV
+Map	device_encoder_2		CV Scale 2			CV
+Map	device_encoder_3		CV Scale 3			CV
+Map	device_encoder_4		CV Scale 4			CV
+Map	device_encoder_5		CV Scale 5			CV
+Map	device_encoder_6		CV Scale 6			CV
+Map	device_encoder_7		CV Scale 7			CV
+Map	device_encoder_8		CV Scale 8			CV
+
+Map	fader_1		CV In Enable			CV

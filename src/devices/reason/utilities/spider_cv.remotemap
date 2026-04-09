@@ -1,0 +1,9 @@
+Scope	Propellerheads	Spider CV Merger & Splitter
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Spider CV"
+Map	device_icon		"CIRCLE_CONTROLLER"
+
+Map	select_device_page_1		Page=Main

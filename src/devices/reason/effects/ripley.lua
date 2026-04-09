@@ -1,0 +1,10 @@
+Ripley = {
+		[1] = "Delay",
+		[2] = "Filter",
+		[3] = "Space",
+		[4] = "Noise",
+		[5] = "Distort",
+		[6] = "Digital",
+		[7] = "LFO 1",
+		[8] = "Mix",
+	},

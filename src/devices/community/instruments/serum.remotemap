@@ -1,0 +1,167 @@
+Scope	Xfer Records	vst3.56535458667358736572756D00000000.Serum
+Define Group	Page	Osc A	Osc B	NoiseSub	Filter	Env 1	Env 2/3	LFO 1	Inactive
+Define Group	Page2	LFO 2	FX Dist	FX Time	FX Space	Macros	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Serum"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc A
+Map	select_device_page_2		Page=Osc B
+Map	select_device_page_3		Page=NoiseSub
+Map	select_device_page_4		Page=Filter
+Map	select_device_page_5		Page=Env 1
+Map	select_device_page_6		Page=Env 2/3
+Map	select_device_page_7		Page=LFO 1
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=LFO 2
+Map	select_device_page2_2		Page2=FX Dist
+Map	select_device_page2_3		Page2=FX Time
+Map	select_device_page2_4		Page2=FX Space
+Map	select_device_page2_5		Page2=Macros
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		A WtPos			Osc A
+Map	device_encoder_2		A Pan			Osc A
+Map	device_encoder_3		A Vol			Osc A
+Map	device_encoder_4		A Unison			Osc A
+Map	device_encoder_5		A UniDet			Osc A
+Map	device_encoder_6		A UniBlend			Osc A
+Map	device_encoder_7		A Uni LR			Osc A
+Map	device_encoder_8		A Octave			Osc A
+
+Map	fader_1		A Semitone			Osc A
+Map	fader_2		A Fine			Osc A
+Map	fader_3		A RandPhase			Osc A
+Map	fader_4		A Warp			Osc A
+Map	fader_5		A WarpAmt			Osc A
+
+Map	device_encoder_1		B WtPos			Osc B
+Map	device_encoder_2		B Pan			Osc B
+Map	device_encoder_3		B Vol			Osc B
+Map	device_encoder_4		B Unison			Osc B
+Map	device_encoder_5		B UniDet			Osc B
+Map	device_encoder_6		B UniBlend			Osc B
+Map	device_encoder_7		B Uni LR			Osc B
+Map	device_encoder_8		B Octave			Osc B
+
+Map	fader_1		B Semitone			Osc B
+Map	fader_2		B Fine			Osc B
+Map	fader_3		B RandPhase			Osc B
+Map	fader_4		B Warp			Osc B
+Map	fader_5		B WarpAmt			Osc B
+
+Map	device_encoder_1		N Level			NoiseSub
+Map	device_encoder_2		N Pitch			NoiseSub
+Map	device_encoder_3		N RandPhase			NoiseSub
+Map	device_encoder_4		S Level			NoiseSub
+Map	device_encoder_5		S Octave			NoiseSub
+Map	device_encoder_6		S Pan			NoiseSub
+
+Map	fader_1		N OneShot			NoiseSub
+Map	fader_2		N Keytrack			NoiseSub
+Map	fader_3		S DirectOut			NoiseSub
+
+Map	device_encoder_1		Fil Type			Filter
+Map	device_encoder_2		Cutoff			Filter
+Map	device_encoder_3		Resonance			Filter
+Map	device_encoder_4		Fil Driv			Filter
+Map	device_encoder_5		Fil Var			Filter
+Map	device_encoder_6		Fat			Filter
+Map	device_encoder_7		Mix			Filter
+Map	device_encoder_8		FilterKeytrack			Filter
+
+Map	fader_1		A To Fil			Filter
+Map	fader_2		B To Fil			Filter
+Map	fader_3		N To Fil			Filter
+Map	fader_4		S To Fil			Filter
+
+Map	device_encoder_1		Env1 Atk			Env 1
+Map	device_encoder_2		Env1 Hold			Env 1
+Map	device_encoder_3		Env1 Dec			Env 1
+Map	device_encoder_4		Env1 Sus			Env 1
+Map	device_encoder_5		Env1 Rel			Env 1
+
+Map	fader_1		Env1 VelSens			Env 1
+
+Map	device_encoder_1		Env2 Atk			Env 2/3
+Map	device_encoder_2		Env2 Hold			Env 2/3
+Map	device_encoder_3		Env2 Dec			Env 2/3
+Map	device_encoder_4		Env2 Sus			Env 2/3
+Map	device_encoder_5		Env2 Rel			Env 2/3
+Map	device_encoder_6		Env3 Atk			Env 2/3
+Map	device_encoder_7		Env3 Dec			Env 2/3
+Map	device_encoder_8		Env3 Rel			Env 2/3
+
+Map	device_encoder_1		LFO1 Rate			LFO 1
+Map	device_encoder_2		LFO1 Del			LFO 1
+Map	device_encoder_3		LFO1 Ris			LFO 1
+Map	device_encoder_4		LFO1 Smth			LFO 1
+Map	device_encoder_5		LFO1 BPM			LFO 1
+
+Map	fader_1		LFO1 Trig			LFO 1
+Map	fader_2		LFO1 Unip			LFO 1
+
+Map	device_encoder_1		LFO2 Rate			LFO 2
+Map	device_encoder_2		LFO2 Del			LFO 2
+Map	device_encoder_3		LFO2 Ris			LFO 2
+Map	device_encoder_4		LFO2 Smth			LFO 2
+Map	device_encoder_5		LFO2 BPM			LFO 2
+
+Map	fader_1		LFO2 Trig			LFO 2
+Map	fader_2		LFO2 Unip			LFO 2
+
+Map	device_encoder_1		Dist Enable			FX Dist
+Map	device_encoder_2		Dist_Mode			FX Dist
+Map	device_encoder_3		Dist_PrePost			FX Dist
+Map	device_encoder_4		Dist_BW			FX Dist
+Map	device_encoder_5		Dist_Cut			FX Dist
+Map	device_encoder_6		Dist_Wet			FX Dist
+
+Map	fader_1		FX Fil Wet			FX Dist
+Map	fader_2		FX Fil Type			FX Dist
+Map	fader_3		FX Fil Freq			FX Dist
+Map	fader_4		FX Fil Reso			FX Dist
+Map	fader_5		FX Fil Drive			FX Dist
+
+Map	device_encoder_1		Cho Enable			FX Time
+Map	device_encoder_2		Cho_Rate			FX Time
+Map	device_encoder_3		Cho_Dep			FX Time
+Map	device_encoder_4		Cho_Feed			FX Time
+Map	device_encoder_5		Cho_Wet			FX Time
+Map	device_encoder_6		Dly Enable			FX Time
+Map	device_encoder_7		Dly_TimL			FX Time
+Map	device_encoder_8		Dly_TimR			FX Time
+
+Map	fader_1		Dly_Feed			FX Time
+Map	fader_2		Dly_Wet			FX Time
+Map	fader_3		Dly_BPM_Sync			FX Time
+Map	fader_4		Dly_Mode			FX Time
+
+Map	device_encoder_1		Rev Enable			FX Space
+Map	device_encoder_2		Rev_Wet			FX Space
+Map	device_encoder_3		Rev_Decay			FX Space
+Map	device_encoder_4		Rev_Locut			FX Space
+Map	device_encoder_5		Rev_Hicut			FX Space
+Map	device_encoder_6		Hyp_Wet			FX Space
+Map	device_encoder_7		Hyp_Rate			FX Space
+Map	device_encoder_8		Hyp_Detune			FX Space
+
+Map	fader_1		Hyp_Unison			FX Space
+Map	fader_2		HypDim_Size			FX Space
+Map	fader_3		HypDim_Mix			FX Space
+Map	fader_4		Comp Enable			FX Space
+Map	fader_5		EQ Enable			FX Space
+
+Map	device_encoder_1		Macro 1			Macros
+Map	device_encoder_2		Macro 2			Macros
+Map	device_encoder_3		Macro 3			Macros
+Map	device_encoder_4		Macro 4			Macros
+Map	device_encoder_5		Macro 5			Macros
+Map	device_encoder_6		Macro 6			Macros
+Map	device_encoder_7		Macro 7			Macros
+Map	device_encoder_8		Macro 8			Macros
+
+Map	fader_9		MasterVol

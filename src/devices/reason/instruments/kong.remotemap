@@ -1,0 +1,388 @@
+Scope	Propellerheads	Kong Drum Designer
+Define Group	Page	Level	Pan	Tone	BusSend	Aux 1	Aux 2	Output	Inactive
+Define Group	Page2	Pitch	Decay	DM Lvl	DM Pit	DM Dec	DM Var	FX1 P1	Inactive2
+Define Group	Page3	FX1 P2	FX2 P1	FX2 P2	DM On	FX1 On	FX2 On	Global	Inactive3
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Kong"
+Map	device_icon		"CIRCLE_DRUMS"
+
+Map	select_device_page_1		Page=Level
+Map	select_device_page_2		Page=Pan
+Map	select_device_page_3		Page=Tone
+Map	select_device_page_4		Page=BusSend
+Map	select_device_page_5		Page=Aux 1
+Map	select_device_page_6		Page=Aux 2
+Map	select_device_page_7		Page=Output
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Pitch
+Map	select_device_page2_2		Page2=Decay
+Map	select_device_page2_3		Page2=DM Lvl
+Map	select_device_page2_4		Page2=DM Pit
+Map	select_device_page2_5		Page2=DM Dec
+Map	select_device_page2_6		Page2=DM Var
+Map	select_device_page2_7		Page2=FX1 P1
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	select_device_page3_1		Page3=FX1 P2
+Map	select_device_page3_2		Page3=FX2 P1
+Map	select_device_page3_3		Page3=FX2 P2
+Map	select_device_page3_4		Page3=DM On
+Map	select_device_page3_5		Page3=FX1 On
+Map	select_device_page3_6		Page3=FX2 On
+Map	select_device_page3_7		Page3=Global
+Map	select_device_page3_inactive		Page3=Inactive3
+
+Map	fader_1		Drum 1 Level			Level
+Map	fader_2		Drum 2 Level			Level
+Map	fader_3		Drum 3 Level			Level
+Map	fader_4		Drum 4 Level			Level
+Map	fader_5		Drum 5 Level			Level
+Map	fader_6		Drum 6 Level			Level
+Map	fader_7		Drum 7 Level			Level
+Map	fader_8		Drum 8 Level			Level
+Map	device_encoder_1		Drum 9 Level			Level
+Map	device_encoder_2		Drum 10 Level			Level
+Map	device_encoder_3		Drum 11 Level			Level
+Map	device_encoder_4		Drum 12 Level			Level
+Map	device_encoder_5		Drum 13 Level			Level
+Map	device_encoder_6		Drum 14 Level			Level
+Map	device_encoder_7		Drum 15 Level			Level
+Map	device_encoder_8		Drum 16 Level			Level
+
+Map	fader_1		Drum 1 Pan			Pan
+Map	fader_2		Drum 2 Pan			Pan
+Map	fader_3		Drum 3 Pan			Pan
+Map	fader_4		Drum 4 Pan			Pan
+Map	fader_5		Drum 5 Pan			Pan
+Map	fader_6		Drum 6 Pan			Pan
+Map	fader_7		Drum 7 Pan			Pan
+Map	fader_8		Drum 8 Pan			Pan
+Map	device_encoder_1		Drum 9 Pan			Pan
+Map	device_encoder_2		Drum 10 Pan			Pan
+Map	device_encoder_3		Drum 11 Pan			Pan
+Map	device_encoder_4		Drum 12 Pan			Pan
+Map	device_encoder_5		Drum 13 Pan			Pan
+Map	device_encoder_6		Drum 14 Pan			Pan
+Map	device_encoder_7		Drum 15 Pan			Pan
+Map	device_encoder_8		Drum 16 Pan			Pan
+
+Map	fader_1		Drum 1 Tone			Tone
+Map	fader_2		Drum 2 Tone			Tone
+Map	fader_3		Drum 3 Tone			Tone
+Map	fader_4		Drum 4 Tone			Tone
+Map	fader_5		Drum 5 Tone			Tone
+Map	fader_6		Drum 6 Tone			Tone
+Map	fader_7		Drum 7 Tone			Tone
+Map	fader_8		Drum 8 Tone			Tone
+Map	device_encoder_1		Drum 9 Tone			Tone
+Map	device_encoder_2		Drum 10 Tone			Tone
+Map	device_encoder_3		Drum 11 Tone			Tone
+Map	device_encoder_4		Drum 12 Tone			Tone
+Map	device_encoder_5		Drum 13 Tone			Tone
+Map	device_encoder_6		Drum 14 Tone			Tone
+Map	device_encoder_7		Drum 15 Tone			Tone
+Map	device_encoder_8		Drum 16 Tone			Tone
+
+Map	fader_1		Drum 1 Bus FX Send			BusSend
+Map	fader_2		Drum 2 Bus FX Send			BusSend
+Map	fader_3		Drum 3 Bus FX Send			BusSend
+Map	fader_4		Drum 4 Bus FX Send			BusSend
+Map	fader_5		Drum 5 Bus FX Send			BusSend
+Map	fader_6		Drum 6 Bus FX Send			BusSend
+Map	fader_7		Drum 7 Bus FX Send			BusSend
+Map	fader_8		Drum 8 Bus FX Send			BusSend
+Map	device_encoder_1		Drum 9 Bus FX Send			BusSend
+Map	device_encoder_2		Drum 10 Bus FX Send			BusSend
+Map	device_encoder_3		Drum 11 Bus FX Send			BusSend
+Map	device_encoder_4		Drum 12 Bus FX Send			BusSend
+Map	device_encoder_5		Drum 13 Bus FX Send			BusSend
+Map	device_encoder_6		Drum 14 Bus FX Send			BusSend
+Map	device_encoder_7		Drum 15 Bus FX Send			BusSend
+Map	device_encoder_8		Drum 16 Bus FX Send			BusSend
+
+Map	fader_1		Drum 1 Aux 1 Send			Aux 1
+Map	fader_2		Drum 2 Aux 1 Send			Aux 1
+Map	fader_3		Drum 3 Aux 1 Send			Aux 1
+Map	fader_4		Drum 4 Aux 1 Send			Aux 1
+Map	fader_5		Drum 5 Aux 1 Send			Aux 1
+Map	fader_6		Drum 6 Aux 1 Send			Aux 1
+Map	fader_7		Drum 7 Aux 1 Send			Aux 1
+Map	fader_8		Drum 8 Aux 1 Send			Aux 1
+Map	device_encoder_1		Drum 9 Aux 1 Send			Aux 1
+Map	device_encoder_2		Drum 10 Aux 1 Send			Aux 1
+Map	device_encoder_3		Drum 11 Aux 1 Send			Aux 1
+Map	device_encoder_4		Drum 12 Aux 1 Send			Aux 1
+Map	device_encoder_5		Drum 13 Aux 1 Send			Aux 1
+Map	device_encoder_6		Drum 14 Aux 1 Send			Aux 1
+Map	device_encoder_7		Drum 15 Aux 1 Send			Aux 1
+Map	device_encoder_8		Drum 16 Aux 1 Send			Aux 1
+
+Map	fader_1		Drum 1 Aux 2 Send			Aux 2
+Map	fader_2		Drum 2 Aux 2 Send			Aux 2
+Map	fader_3		Drum 3 Aux 2 Send			Aux 2
+Map	fader_4		Drum 4 Aux 2 Send			Aux 2
+Map	fader_5		Drum 5 Aux 2 Send			Aux 2
+Map	fader_6		Drum 6 Aux 2 Send			Aux 2
+Map	fader_7		Drum 7 Aux 2 Send			Aux 2
+Map	fader_8		Drum 8 Aux 2 Send			Aux 2
+Map	device_encoder_1		Drum 9 Aux 2 Send			Aux 2
+Map	device_encoder_2		Drum 10 Aux 2 Send			Aux 2
+Map	device_encoder_3		Drum 11 Aux 2 Send			Aux 2
+Map	device_encoder_4		Drum 12 Aux 2 Send			Aux 2
+Map	device_encoder_5		Drum 13 Aux 2 Send			Aux 2
+Map	device_encoder_6		Drum 14 Aux 2 Send			Aux 2
+Map	device_encoder_7		Drum 15 Aux 2 Send			Aux 2
+Map	device_encoder_8		Drum 16 Aux 2 Send			Aux 2
+
+Map	fader_1		Drum 1 Output			Output
+Map	fader_2		Drum 2 Output			Output
+Map	fader_3		Drum 3 Output			Output
+Map	fader_4		Drum 4 Output			Output
+Map	fader_5		Drum 5 Output			Output
+Map	fader_6		Drum 6 Output			Output
+Map	fader_7		Drum 7 Output			Output
+Map	fader_8		Drum 8 Output			Output
+Map	device_encoder_1		Drum 9 Output			Output
+Map	device_encoder_2		Drum 10 Output			Output
+Map	device_encoder_3		Drum 11 Output			Output
+Map	device_encoder_4		Drum 12 Output			Output
+Map	device_encoder_5		Drum 13 Output			Output
+Map	device_encoder_6		Drum 14 Output			Output
+Map	device_encoder_7		Drum 15 Output			Output
+Map	device_encoder_8		Drum 16 Output			Output
+
+Map	fader_1		Drum 1 Pitch Offset			Pitch
+Map	fader_2		Drum 2 Pitch Offset			Pitch
+Map	fader_3		Drum 3 Pitch Offset			Pitch
+Map	fader_4		Drum 4 Pitch Offset			Pitch
+Map	fader_5		Drum 5 Pitch Offset			Pitch
+Map	fader_6		Drum 6 Pitch Offset			Pitch
+Map	fader_7		Drum 7 Pitch Offset			Pitch
+Map	fader_8		Drum 8 Pitch Offset			Pitch
+Map	device_encoder_1		Drum 9 Pitch Offset			Pitch
+Map	device_encoder_2		Drum 10 Pitch Offset			Pitch
+Map	device_encoder_3		Drum 11 Pitch Offset			Pitch
+Map	device_encoder_4		Drum 12 Pitch Offset			Pitch
+Map	device_encoder_5		Drum 13 Pitch Offset			Pitch
+Map	device_encoder_6		Drum 14 Pitch Offset			Pitch
+Map	device_encoder_7		Drum 15 Pitch Offset			Pitch
+Map	device_encoder_8		Drum 16 Pitch Offset			Pitch
+
+Map	fader_1		Drum 1 Decay Offset			Decay
+Map	fader_2		Drum 2 Decay Offset			Decay
+Map	fader_3		Drum 3 Decay Offset			Decay
+Map	fader_4		Drum 4 Decay Offset			Decay
+Map	fader_5		Drum 5 Decay Offset			Decay
+Map	fader_6		Drum 6 Decay Offset			Decay
+Map	fader_7		Drum 7 Decay Offset			Decay
+Map	fader_8		Drum 8 Decay Offset			Decay
+Map	device_encoder_1		Drum 9 Decay Offset			Decay
+Map	device_encoder_2		Drum 10 Decay Offset			Decay
+Map	device_encoder_3		Drum 11 Decay Offset			Decay
+Map	device_encoder_4		Drum 12 Decay Offset			Decay
+Map	device_encoder_5		Drum 13 Decay Offset			Decay
+Map	device_encoder_6		Drum 14 Decay Offset			Decay
+Map	device_encoder_7		Drum 15 Decay Offset			Decay
+Map	device_encoder_8		Drum 16 Decay Offset			Decay
+
+Map	fader_1		Drum 1 DM Level			DM Lvl
+Map	fader_2		Drum 2 DM Level			DM Lvl
+Map	fader_3		Drum 3 DM Level			DM Lvl
+Map	fader_4		Drum 4 DM Level			DM Lvl
+Map	fader_5		Drum 5 DM Level			DM Lvl
+Map	fader_6		Drum 6 DM Level			DM Lvl
+Map	fader_7		Drum 7 DM Level			DM Lvl
+Map	fader_8		Drum 8 DM Level			DM Lvl
+Map	device_encoder_1		Drum 9 DM Level			DM Lvl
+Map	device_encoder_2		Drum 10 DM Level			DM Lvl
+Map	device_encoder_3		Drum 11 DM Level			DM Lvl
+Map	device_encoder_4		Drum 12 DM Level			DM Lvl
+Map	device_encoder_5		Drum 13 DM Level			DM Lvl
+Map	device_encoder_6		Drum 14 DM Level			DM Lvl
+Map	device_encoder_7		Drum 15 DM Level			DM Lvl
+Map	device_encoder_8		Drum 16 DM Level			DM Lvl
+
+Map	fader_1		Drum 1 DM Pitch			DM Pit
+Map	fader_2		Drum 2 DM Pitch			DM Pit
+Map	fader_3		Drum 3 DM Pitch			DM Pit
+Map	fader_4		Drum 4 DM Pitch			DM Pit
+Map	fader_5		Drum 5 DM Pitch			DM Pit
+Map	fader_6		Drum 6 DM Pitch			DM Pit
+Map	fader_7		Drum 7 DM Pitch			DM Pit
+Map	fader_8		Drum 8 DM Pitch			DM Pit
+Map	device_encoder_1		Drum 9 DM Pitch			DM Pit
+Map	device_encoder_2		Drum 10 DM Pitch			DM Pit
+Map	device_encoder_3		Drum 11 DM Pitch			DM Pit
+Map	device_encoder_4		Drum 12 DM Pitch			DM Pit
+Map	device_encoder_5		Drum 13 DM Pitch			DM Pit
+Map	device_encoder_6		Drum 14 DM Pitch			DM Pit
+Map	device_encoder_7		Drum 15 DM Pitch			DM Pit
+Map	device_encoder_8		Drum 16 DM Pitch			DM Pit
+
+Map	fader_1		Drum 1 DM Decay			DM Dec
+Map	fader_2		Drum 2 DM Decay			DM Dec
+Map	fader_3		Drum 3 DM Decay			DM Dec
+Map	fader_4		Drum 4 DM Decay			DM Dec
+Map	fader_5		Drum 5 DM Decay			DM Dec
+Map	fader_6		Drum 6 DM Decay			DM Dec
+Map	fader_7		Drum 7 DM Decay			DM Dec
+Map	fader_8		Drum 8 DM Decay			DM Dec
+Map	device_encoder_1		Drum 9 DM Decay			DM Dec
+Map	device_encoder_2		Drum 10 DM Decay			DM Dec
+Map	device_encoder_3		Drum 11 DM Decay			DM Dec
+Map	device_encoder_4		Drum 12 DM Decay			DM Dec
+Map	device_encoder_5		Drum 13 DM Decay			DM Dec
+Map	device_encoder_6		Drum 14 DM Decay			DM Dec
+Map	device_encoder_7		Drum 15 DM Decay			DM Dec
+Map	device_encoder_8		Drum 16 DM Decay			DM Dec
+
+Map	fader_1		Drum 1 DM Variable			DM Var
+Map	fader_2		Drum 2 DM Variable			DM Var
+Map	fader_3		Drum 3 DM Variable			DM Var
+Map	fader_4		Drum 4 DM Variable			DM Var
+Map	fader_5		Drum 5 DM Variable			DM Var
+Map	fader_6		Drum 6 DM Variable			DM Var
+Map	fader_7		Drum 7 DM Variable			DM Var
+Map	fader_8		Drum 8 DM Variable			DM Var
+Map	device_encoder_1		Drum 9 DM Variable			DM Var
+Map	device_encoder_2		Drum 10 DM Variable			DM Var
+Map	device_encoder_3		Drum 11 DM Variable			DM Var
+Map	device_encoder_4		Drum 12 DM Variable			DM Var
+Map	device_encoder_5		Drum 13 DM Variable			DM Var
+Map	device_encoder_6		Drum 14 DM Variable			DM Var
+Map	device_encoder_7		Drum 15 DM Variable			DM Var
+Map	device_encoder_8		Drum 16 DM Variable			DM Var
+
+Map	fader_1		Drum 1 FX1 P1			FX1 P1
+Map	fader_2		Drum 2 FX1 P1			FX1 P1
+Map	fader_3		Drum 3 FX1 P1			FX1 P1
+Map	fader_4		Drum 4 FX1 P1			FX1 P1
+Map	fader_5		Drum 5 FX1 P1			FX1 P1
+Map	fader_6		Drum 6 FX1 P1			FX1 P1
+Map	fader_7		Drum 7 FX1 P1			FX1 P1
+Map	fader_8		Drum 8 FX1 P1			FX1 P1
+Map	device_encoder_1		Drum 9 FX1 P1			FX1 P1
+Map	device_encoder_2		Drum 10 FX1 P1			FX1 P1
+Map	device_encoder_3		Drum 11 FX1 P1			FX1 P1
+Map	device_encoder_4		Drum 12 FX1 P1			FX1 P1
+Map	device_encoder_5		Drum 13 FX1 P1			FX1 P1
+Map	device_encoder_6		Drum 14 FX1 P1			FX1 P1
+Map	device_encoder_7		Drum 15 FX1 P1			FX1 P1
+Map	device_encoder_8		Drum 16 FX1 P1			FX1 P1
+
+Map	fader_1		Drum 1 FX1 P2			FX1 P2
+Map	fader_2		Drum 2 FX1 P2			FX1 P2
+Map	fader_3		Drum 3 FX1 P2			FX1 P2
+Map	fader_4		Drum 4 FX1 P2			FX1 P2
+Map	fader_5		Drum 5 FX1 P2			FX1 P2
+Map	fader_6		Drum 6 FX1 P2			FX1 P2
+Map	fader_7		Drum 7 FX1 P2			FX1 P2
+Map	fader_8		Drum 8 FX1 P2			FX1 P2
+Map	device_encoder_1		Drum 9 FX1 P2			FX1 P2
+Map	device_encoder_2		Drum 10 FX1 P2			FX1 P2
+Map	device_encoder_3		Drum 11 FX1 P2			FX1 P2
+Map	device_encoder_4		Drum 12 FX1 P2			FX1 P2
+Map	device_encoder_5		Drum 13 FX1 P2			FX1 P2
+Map	device_encoder_6		Drum 14 FX1 P2			FX1 P2
+Map	device_encoder_7		Drum 15 FX1 P2			FX1 P2
+Map	device_encoder_8		Drum 16 FX1 P2			FX1 P2
+
+Map	fader_1		Drum 1 FX2 P1			FX2 P1
+Map	fader_2		Drum 2 FX2 P1			FX2 P1
+Map	fader_3		Drum 3 FX2 P1			FX2 P1
+Map	fader_4		Drum 4 FX2 P1			FX2 P1
+Map	fader_5		Drum 5 FX2 P1			FX2 P1
+Map	fader_6		Drum 6 FX2 P1			FX2 P1
+Map	fader_7		Drum 7 FX2 P1			FX2 P1
+Map	fader_8		Drum 8 FX2 P1			FX2 P1
+Map	device_encoder_1		Drum 9 FX2 P1			FX2 P1
+Map	device_encoder_2		Drum 10 FX2 P1			FX2 P1
+Map	device_encoder_3		Drum 11 FX2 P1			FX2 P1
+Map	device_encoder_4		Drum 12 FX2 P1			FX2 P1
+Map	device_encoder_5		Drum 13 FX2 P1			FX2 P1
+Map	device_encoder_6		Drum 14 FX2 P1			FX2 P1
+Map	device_encoder_7		Drum 15 FX2 P1			FX2 P1
+Map	device_encoder_8		Drum 16 FX2 P1			FX2 P1
+
+Map	fader_1		Drum 1 FX2 P2			FX2 P2
+Map	fader_2		Drum 2 FX2 P2			FX2 P2
+Map	fader_3		Drum 3 FX2 P2			FX2 P2
+Map	fader_4		Drum 4 FX2 P2			FX2 P2
+Map	fader_5		Drum 5 FX2 P2			FX2 P2
+Map	fader_6		Drum 6 FX2 P2			FX2 P2
+Map	fader_7		Drum 7 FX2 P2			FX2 P2
+Map	fader_8		Drum 8 FX2 P2			FX2 P2
+Map	device_encoder_1		Drum 9 FX2 P2			FX2 P2
+Map	device_encoder_2		Drum 10 FX2 P2			FX2 P2
+Map	device_encoder_3		Drum 11 FX2 P2			FX2 P2
+Map	device_encoder_4		Drum 12 FX2 P2			FX2 P2
+Map	device_encoder_5		Drum 13 FX2 P2			FX2 P2
+Map	device_encoder_6		Drum 14 FX2 P2			FX2 P2
+Map	device_encoder_7		Drum 15 FX2 P2			FX2 P2
+Map	device_encoder_8		Drum 16 FX2 P2			FX2 P2
+
+Map	fader_1		Drum 1 DM On			DM On
+Map	fader_2		Drum 2 DM On			DM On
+Map	fader_3		Drum 3 DM On			DM On
+Map	fader_4		Drum 4 DM On			DM On
+Map	fader_5		Drum 5 DM On			DM On
+Map	fader_6		Drum 6 DM On			DM On
+Map	fader_7		Drum 7 DM On			DM On
+Map	fader_8		Drum 8 DM On			DM On
+Map	device_encoder_1		Drum 9 DM On			DM On
+Map	device_encoder_2		Drum 10 DM On			DM On
+Map	device_encoder_3		Drum 11 DM On			DM On
+Map	device_encoder_4		Drum 12 DM On			DM On
+Map	device_encoder_5		Drum 13 DM On			DM On
+Map	device_encoder_6		Drum 14 DM On			DM On
+Map	device_encoder_7		Drum 15 DM On			DM On
+Map	device_encoder_8		Drum 16 DM On			DM On
+
+Map	fader_1		Drum 1 FX1 On			FX1 On
+Map	fader_2		Drum 2 FX1 On			FX1 On
+Map	fader_3		Drum 3 FX1 On			FX1 On
+Map	fader_4		Drum 4 FX1 On			FX1 On
+Map	fader_5		Drum 5 FX1 On			FX1 On
+Map	fader_6		Drum 6 FX1 On			FX1 On
+Map	fader_7		Drum 7 FX1 On			FX1 On
+Map	fader_8		Drum 8 FX1 On			FX1 On
+Map	device_encoder_1		Drum 9 FX1 On			FX1 On
+Map	device_encoder_2		Drum 10 FX1 On			FX1 On
+Map	device_encoder_3		Drum 11 FX1 On			FX1 On
+Map	device_encoder_4		Drum 12 FX1 On			FX1 On
+Map	device_encoder_5		Drum 13 FX1 On			FX1 On
+Map	device_encoder_6		Drum 14 FX1 On			FX1 On
+Map	device_encoder_7		Drum 15 FX1 On			FX1 On
+Map	device_encoder_8		Drum 16 FX1 On			FX1 On
+
+Map	fader_1		Drum 1 FX2 On			FX2 On
+Map	fader_2		Drum 2 FX2 On			FX2 On
+Map	fader_3		Drum 3 FX2 On			FX2 On
+Map	fader_4		Drum 4 FX2 On			FX2 On
+Map	fader_5		Drum 5 FX2 On			FX2 On
+Map	fader_6		Drum 6 FX2 On			FX2 On
+Map	fader_7		Drum 7 FX2 On			FX2 On
+Map	fader_8		Drum 8 FX2 On			FX2 On
+Map	device_encoder_1		Drum 9 FX2 On			FX2 On
+Map	device_encoder_2		Drum 10 FX2 On			FX2 On
+Map	device_encoder_3		Drum 11 FX2 On			FX2 On
+Map	device_encoder_4		Drum 12 FX2 On			FX2 On
+Map	device_encoder_5		Drum 13 FX2 On			FX2 On
+Map	device_encoder_6		Drum 14 FX2 On			FX2 On
+Map	device_encoder_7		Drum 15 FX2 On			FX2 On
+Map	device_encoder_8		Drum 16 FX2 On			FX2 On
+
+Map	device_encoder_1		Master FX P1			Global
+Map	device_encoder_2		Master FX P2			Global
+Map	device_encoder_3		Bus FX P1			Global
+Map	device_encoder_4		Bus FX P2			Global
+Map	device_encoder_5		Level Bus FX to Master FX			Global
+Map	fader_1		Master FX On			Global
+Map	fader_2		Bus FX On			Global
+Map	fader_3		Quick Sample			Global
+Map	fader_4		Set all Mutes and Solos to Off			Global
+
+Map	fader_9		Master Level

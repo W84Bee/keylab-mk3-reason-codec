@@ -1,0 +1,10 @@
+SubTractor = {
+		[1] = "Osc 1",
+		[2] = "Osc 2",
+		[3] = "Filter",
+		[4] = "AmpEnv",
+		[5] = "ModEnv",
+		[6] = "LFOs",
+		[7] = "ModWhl",
+		[8] = "Vel/Ext",
+	},

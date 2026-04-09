@@ -1,0 +1,121 @@
+Scope	Propellerheads	SubTractor Analog Synthesizer
+Define Group	Page	Osc 1	Osc 2	Filter	AmpEnv	ModEnv	LFOs	ModWhl	Inactive
+Define Group	Page2	Vel/Ext	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"SubTractor"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Osc 1
+Map	select_device_page_2		Page=Osc 2
+Map	select_device_page_3		Page=Filter
+Map	select_device_page_4		Page=AmpEnv
+Map	select_device_page_5		Page=ModEnv
+Map	select_device_page_6		Page=LFOs
+Map	select_device_page_7		Page=ModWhl
+Map	select_device_page_inactive		Page=Inactive
+Map	select_device_page2_1		Page2=Vel/Ext
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Osc1 Wave			Osc 1
+Map	device_encoder_2		Osc1 Octave			Osc 1
+Map	device_encoder_3		Osc1 Semitone			Osc 1
+Map	device_encoder_4		Osc1 Fine Tune			Osc 1
+Map	device_encoder_5		Osc1 Phase Mode			Osc 1
+Map	device_encoder_6		Osc1 Phase Diff			Osc 1
+Map	device_encoder_7		Osc1 Kbd Track			Osc 1
+Map	device_encoder_8		Osc Mix			Osc 1
+
+Map	fader_1		FM Amount			Osc 1
+Map	fader_2		Noise Level			Osc 1
+Map	fader_3		Noise Decay			Osc 1
+Map	fader_4		Noise Color			Osc 1
+Map	fader_5		Noise On/Off			Osc 1
+Map	fader_6		FM Vel Amount			Osc 1
+Map	fader_7		Phase Vel Amount			Osc 1
+Map	fader_8		Mix Vel Amount			Osc 1
+
+Map	device_encoder_1		Osc2 On/Off			Osc 2
+Map	device_encoder_2		Osc2 Wave			Osc 2
+Map	device_encoder_3		Osc2 Octave			Osc 2
+Map	device_encoder_4		Osc2 Semitone			Osc 2
+Map	device_encoder_5		Osc2 Fine Tune			Osc 2
+Map	device_encoder_6		Osc2 Phase Mode			Osc 2
+Map	device_encoder_7		Osc2 Phase Diff			Osc 2
+Map	device_encoder_8		Osc2 Kbd Track			Osc 2
+
+Map	fader_1		Ring Mod			Osc 2
+Map	fader_2		Portamento			Osc 2
+Map	fader_3		Polyphony			Osc 2
+Map	fader_4		Key Mode			Osc 2
+Map	fader_5		Low Bandwidth On/Off			Osc 2
+Map	fader_6		Pitch Bend Range			Osc 2
+
+Map	device_encoder_1		Filter Type			Filter
+Map	device_encoder_2		Filter Freq			Filter
+Map	device_encoder_3		Filter Res			Filter
+Map	device_encoder_4		Filter Kbd Track			Filter
+Map	device_encoder_5		Filter2 On/Off			Filter
+Map	device_encoder_6		Filter2 Freq			Filter
+Map	device_encoder_7		Filter2 Res			Filter
+Map	device_encoder_8		Filter Link Freq On/Off			Filter
+
+Map	fader_1		Filter Env Amount			Filter
+Map	fader_2		Filter Env Invert			Filter
+Map	fader_3		Filter2 Freq Vel Amount			Filter
+Map	fader_4		Filter Env Vel Amount			Filter
+Map	fader_5		Filter Decay Vel Amount			Filter
+
+Map	device_encoder_1		Amp Env Attack			AmpEnv
+Map	device_encoder_2		Amp Env Decay			AmpEnv
+Map	device_encoder_3		Amp Env Sustain			AmpEnv
+Map	device_encoder_4		Amp Env Release			AmpEnv
+Map	device_encoder_5		Amp Vel Amount			AmpEnv
+Map	device_encoder_6		Amp Attack Vel Amount			AmpEnv
+
+Map	fader_1		Master Level			AmpEnv
+
+Map	device_encoder_1		Mod Env Attack			ModEnv
+Map	device_encoder_2		Mod Env Decay			ModEnv
+Map	device_encoder_3		Mod Env Sustain			ModEnv
+Map	device_encoder_4		Mod Env Release			ModEnv
+Map	device_encoder_5		Mod Env Gain			ModEnv
+Map	device_encoder_6		Mod Env Dest			ModEnv
+Map	device_encoder_7		Mod Env Invert			ModEnv
+Map	device_encoder_8		Mod Env Vel Amount			ModEnv
+
+Map	device_encoder_1		LFO1 Wave			LFOs
+Map	device_encoder_2		LFO1 Rate			LFOs
+Map	device_encoder_3		LFO1 Amount			LFOs
+Map	device_encoder_4		LFO1 Dest			LFOs
+Map	device_encoder_5		LFO2 Rate			LFOs
+Map	device_encoder_6		LFO2 Amount			LFOs
+Map	device_encoder_7		LFO2 Dest			LFOs
+Map	device_encoder_8		LFO2 Delay			LFOs
+
+Map	fader_1		LFO2 Kbd Track			LFOs
+Map	fader_2		LFO Sync Enable			LFOs
+
+Map	device_encoder_1		Filter Freq Mod Wheel Amount			ModWhl
+Map	device_encoder_2		Filter Res Mod Wheel Amount			ModWhl
+Map	device_encoder_3		FM Mod Wheel Amount			ModWhl
+Map	device_encoder_4		Phase Diff Mod Wheel Amount			ModWhl
+Map	device_encoder_5		LFO1 Mod Wheel Amount			ModWhl
+
+Map	device_encoder_1		Filter Freq Ext Mod			Vel/Ext
+Map	device_encoder_2		LFO1 Ext Mod			Vel/Ext
+Map	device_encoder_3		Amp Ext Mod			Vel/Ext
+Map	device_encoder_4		FM Ext Mod			Vel/Ext
+Map	device_encoder_5		Ext Mod Select			Vel/Ext
+
+Map	fader_1		FM Vel Amount			Vel/Ext
+Map	fader_2		Phase Vel Amount			Vel/Ext
+Map	fader_3		Filter2 Freq Vel Amount			Vel/Ext
+Map	fader_4		Filter Env Vel Amount			Vel/Ext
+Map	fader_5		Filter Decay Vel Amount			Vel/Ext
+Map	fader_6		Mix Vel Amount			Vel/Ext
+Map	fader_7		Amp Attack Vel Amount			Vel/Ext
+Map	fader_8		Amp Vel Amount			Vel/Ext
+
+Map	fader_9		Master Level

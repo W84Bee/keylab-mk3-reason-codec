@@ -1,0 +1,55 @@
+Scope	Propellerhead Software	se.propellerheads.Synchronous
+Define Group	Page	Dist	Filter	Delay	Reverb	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Synchronous"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Dist
+Map	select_device_page_2		Page=Filter
+Map	select_device_page_3		Page=Delay
+Map	select_device_page_4		Page=Reverb
+Map	select_device_page_5		Page=Mix
+
+Map	device_encoder_1		Enabled			Dist
+Map	device_encoder_2		Dist Amount			Dist
+Map	device_encoder_3		Dist Character			Dist
+Map	device_encoder_4		Dist Type			Dist
+
+Map	fader_1		Dist On			Dist
+Map	fader_2		Dist Post Filter			Dist
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Reso			Filter
+Map	device_encoder_3		Filter Type			Filter
+Map	device_encoder_4		Filter Lag			Filter
+
+Map	fader_1		Filter On			Filter
+
+Map	device_encoder_1		Delay  Amount			Delay
+Map	device_encoder_2		Delay Time			Delay
+Map	device_encoder_3		Delay Synched Time			Delay
+Map	device_encoder_4		Delay Feedback			Delay
+Map	device_encoder_5		Delay Pan			Delay
+
+Map	fader_1		Delay On			Delay
+Map	fader_2		Delay Keep Pitch			Delay
+Map	fader_3		Delay Tempo Sync			Delay
+Map	fader_4		Delay Ping Pong			Delay
+Map	fader_5		Delay Roll			Delay
+Map	fader_6		Delay SendReturn			Delay
+
+Map	device_encoder_1		Reverb Amount			Reverb
+Map	device_encoder_2		Reverb Decay			Reverb
+Map	device_encoder_3		Reverb Size			Reverb
+Map	device_encoder_4		Reverb Damp			Reverb
+
+Map	fader_1		Reverb On			Reverb
+Map	fader_2		Reverb SendReturn			Reverb
+
+Map	device_encoder_1		Level			Mix
+Map	device_encoder_2		DryWet			Mix
+Map	device_encoder_3		Master Level			Mix
+
+Map	fader_1		Level InOut			Mix

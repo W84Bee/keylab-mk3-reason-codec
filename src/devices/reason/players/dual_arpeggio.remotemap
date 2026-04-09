@@ -1,0 +1,48 @@
+Scope	Propellerhead Software	se.propellerheads.Arpeggio
+Define Group	Page	Arp 1	Arp 2	Global
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Dual Arpeggio"
+Map	device_icon		"CIRCLE_PADS"
+
+Map	select_device_page_1		Page=Arp 1
+Map	select_device_page_2		Page=Arp 2
+Map	select_device_page_3		Page=Global
+
+Map	device_encoder_1		Low Key 1			Arp 1
+Map	device_encoder_2		High Key 1			Arp 1
+Map	device_encoder_3		Rate 1			Arp 1
+Map	device_encoder_4		Octaves 1			Arp 1
+Map	device_encoder_5		Direction 1			Arp 1
+Map	device_encoder_6		Arp Steps 1			Arp 1
+Map	device_encoder_7		Shift Step 1			Arp 1
+Map	device_encoder_8		Transpose 1			Arp 1
+
+Map	fader_1		Arpeggio On 1			Arp 1
+Map	fader_2		Repeat 1			Arp 1
+Map	fader_3		Arp Steps On 1			Arp 1
+Map	fader_4		Pattern On 1			Arp 1
+Map	fader_5		Velocity On 1			Arp 1
+Map	fader_6		Gate Length 1			Arp 1
+
+Map	device_encoder_1		Low Key 2			Arp 2
+Map	device_encoder_2		High Key 2			Arp 2
+Map	device_encoder_3		Rate 2			Arp 2
+Map	device_encoder_4		Octaves 2			Arp 2
+Map	device_encoder_5		Direction 2			Arp 2
+Map	device_encoder_6		Arp Steps 2			Arp 2
+Map	device_encoder_7		Shift Step 2			Arp 2
+Map	device_encoder_8		Transpose 2			Arp 2
+
+Map	fader_1		Arpeggio On 2			Arp 2
+Map	fader_2		Repeat 2			Arp 2
+Map	fader_3		Arp Steps On 2			Arp 2
+Map	fader_4		Pattern On 2			Arp 2
+Map	fader_5		Velocity On 2			Arp 2
+Map	fader_6		Gate Length 2			Arp 2
+
+Map	device_encoder_1		Pattern Select			Global
+
+Map	fader_1		On			Global
+Map	fader_2		Hold			Global

@@ -1,0 +1,59 @@
+Scope	Propellerhead Software	se.propellerheads.NoteTool
+Define Group	Page	Pitch	Velocity	Length	Hold	Route
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Note Tool"
+Map	device_icon		"CIRCLE_PADS"
+
+Map	select_device_page_1		Page=Pitch
+Map	select_device_page_2		Page=Velocity
+Map	select_device_page_3		Page=Length
+Map	select_device_page_4		Page=Hold
+Map	select_device_page_5		Page=Route
+
+Map	device_encoder_1		Low Key			Pitch
+Map	device_encoder_2		High Key			Pitch
+Map	device_encoder_3		Pitch Offset			Pitch
+Map	device_encoder_4		Fixed Pitch			Pitch
+Map	device_encoder_5		Octave Offset			Pitch
+
+Map	fader_1		Filter by Pitch			Pitch
+Map	fader_2		Pitch Adjust On			Pitch
+Map	fader_3		Pitch Adjust Mode			Pitch
+Map	fader_4		Octave Adjust On			Pitch
+
+Map	device_encoder_1		Low Velocity			Velocity
+Map	device_encoder_2		High Velocity			Velocity
+Map	device_encoder_3		Velocity Offset			Velocity
+Map	device_encoder_4		Fixed Velocity			Velocity
+Map	device_encoder_5		Scale Velocity			Velocity
+Map	device_encoder_6		Velocity Curve P1 Y			Velocity
+Map	device_encoder_7		Velocity Curve P1 Shape			Velocity
+Map	device_encoder_8		Velocity Curve P2 X			Velocity
+
+Map	fader_1		Filter by Velocity			Velocity
+Map	fader_2		Velocity Adjust On			Velocity
+Map	fader_3		Velocity Adjust Mode			Velocity
+Map	fader_4		Velocity Curve P2 On			Velocity
+Map	fader_5		Velocity Curve P2 Y			Velocity
+Map	fader_6		Velocity Curve P2 Shape			Velocity
+Map	fader_7		Velocity Curve P3 Y			Velocity
+
+Map	device_encoder_1		Note Length			Length
+Map	device_encoder_2		Max Notes			Length
+Map	device_encoder_3		Restrict Poly Prio			Length
+
+Map	fader_1		Note Length On			Length
+Map	fader_2		Note Length Mode			Length
+Map	fader_3		Restrict Poly On			Length
+
+Map	device_encoder_1		Hold Mode			Hold
+
+Map	fader_1		Hold On			Hold
+Map	fader_2		Hold Reset			Hold
+
+Map	device_encoder_1		Routing Mode			Route
+Map	device_encoder_2		Pattern Select			Route
+
+Map	fader_1		On			Route

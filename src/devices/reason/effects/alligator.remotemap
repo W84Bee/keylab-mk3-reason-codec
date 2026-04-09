@@ -1,0 +1,93 @@
+Scope	Propellerheads	Alligator
+Define Group	Page	Pattern	HiPass	BandPass	LowPass	Env/LFO	TimeFX	Mix
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Alligator"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Pattern
+Map	select_device_page_2		Page=HiPass
+Map	select_device_page_3		Page=BandPass
+Map	select_device_page_4		Page=LowPass
+Map	select_device_page_5		Page=Env/LFO
+Map	select_device_page_6		Page=TimeFX
+Map	select_device_page_7		Page=Mix
+
+Map	device_encoder_1		Pattern			Pattern
+Map	device_encoder_2		Shift			Pattern
+Map	device_encoder_3		Resolution			Pattern
+Map	device_encoder_4		Ducking			Pattern
+Map	device_encoder_5		Enabled			Pattern
+
+Map	fader_1		Pattern Enable			Pattern
+Map	fader_2		Shuffle			Pattern
+Map	fader_3		Gate 1 Trig			Pattern
+Map	fader_4		Gate 2 Trig			Pattern
+Map	fader_5		Gate 3 Trig			Pattern
+
+Map	device_encoder_1		High Pass Frequency			HiPass
+Map	device_encoder_2		High Pass Resonance			HiPass
+Map	device_encoder_3		High Pass Env Amount			HiPass
+Map	device_encoder_4		High Pass LFO Amount			HiPass
+Map	device_encoder_5		High Pass Drive Amount			HiPass
+Map	device_encoder_6		High Pass Phaser Amount			HiPass
+Map	device_encoder_7		High Pass Delay Amount			HiPass
+Map	device_encoder_8		High Pass Volume			HiPass
+
+Map	fader_1		High Pass Filter On			HiPass
+Map	fader_2		High Pass Pan			HiPass
+
+Map	device_encoder_1		Band Pass Frequency			BandPass
+Map	device_encoder_2		Band Pass Resonance			BandPass
+Map	device_encoder_3		Band Pass Env Amount			BandPass
+Map	device_encoder_4		Band Pass LFO Amount			BandPass
+Map	device_encoder_5		Band Pass Drive Amount			BandPass
+Map	device_encoder_6		Band Pass Phaser Amount			BandPass
+Map	device_encoder_7		Band Pass Delay Amount			BandPass
+Map	device_encoder_8		Band Pass Volume			BandPass
+
+Map	fader_1		Band Pass Filter On			BandPass
+Map	fader_2		Band Pass Pan			BandPass
+
+Map	device_encoder_1		Low Pass Frequency			LowPass
+Map	device_encoder_2		Low Pass Resonance			LowPass
+Map	device_encoder_3		Low Pass Env Amount			LowPass
+Map	device_encoder_4		Low Pass LFO Amount			LowPass
+Map	device_encoder_5		Low Pass Drive Amount			LowPass
+Map	device_encoder_6		Low Pass Phaser Amount			LowPass
+Map	device_encoder_7		Low Pass Delay Amount			LowPass
+Map	device_encoder_8		Low Pass Volume			LowPass
+
+Map	fader_1		Low Pass Filter On			LowPass
+Map	fader_2		Low Pass Pan			LowPass
+
+Map	device_encoder_1		Amp Env Attack			Env/LFO
+Map	device_encoder_2		Amp Env Decay			Env/LFO
+Map	device_encoder_3		Amp Env Release			Env/LFO
+Map	device_encoder_4		Filter Env Attack			Env/LFO
+Map	device_encoder_5		Filter Env Decay			Env/LFO
+Map	device_encoder_6		Filter Env Release			Env/LFO
+Map	device_encoder_7		LFO Freq			Env/LFO
+Map	device_encoder_8		LFO Waveform			Env/LFO
+
+Map	fader_1		LFOSync			Env/LFO
+
+Map	device_encoder_1		Delay Time			TimeFX
+Map	device_encoder_2		Delay Feedback			TimeFX
+Map	device_encoder_3		Delay Pan			TimeFX
+Map	device_encoder_4		Phaser Rate			TimeFX
+Map	device_encoder_5		Phaser Feedback			TimeFX
+
+Map	fader_1		DelaySync			TimeFX
+
+Map	device_encoder_1		High Pass Volume			Mix
+Map	device_encoder_2		High Pass Pan			Mix
+Map	device_encoder_3		Band Pass Volume			Mix
+Map	device_encoder_4		Band Pass Pan			Mix
+Map	device_encoder_5		Low Pass Volume			Mix
+Map	device_encoder_6		Low Pass Pan			Mix
+Map	device_encoder_7		Dry Volume			Mix
+Map	device_encoder_8		Dry Pan			Mix
+
+Map	fader_9		Master Volume

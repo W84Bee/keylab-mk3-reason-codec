@@ -1,0 +1,36 @@
+Scope	Propellerheads	Line Mixer 6:2
+Define Group	Page	Levels	Pans	Aux
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Line Mixer 6:2"
+Map	device_icon		"CIRCLE_LOUDSPEAKER"
+
+Map	select_device_page_1		Page=Levels
+Map	select_device_page_2		Page=Pans
+Map	select_device_page_3		Page=Aux
+
+Map	fader_1		Channel 1 Level			Levels
+Map	fader_2		Channel 2 Level			Levels
+Map	fader_3		Channel 3 Level			Levels
+Map	fader_4		Channel 4 Level			Levels
+Map	fader_5		Channel 5 Level			Levels
+Map	fader_6		Channel 6 Level			Levels
+Map	fader_7		Aux Return Level			Levels
+
+Map	device_encoder_1		Channel 1 Pan			Pans
+Map	device_encoder_2		Channel 2 Pan			Pans
+Map	device_encoder_3		Channel 3 Pan			Pans
+Map	device_encoder_4		Channel 4 Pan			Pans
+Map	device_encoder_5		Channel 5 Pan			Pans
+Map	device_encoder_6		Channel 6 Pan			Pans
+
+Map	fader_1		Channel 1 Aux Send			Aux
+Map	fader_2		Channel 2 Aux Send			Aux
+Map	fader_3		Channel 3 Aux Send			Aux
+Map	fader_4		Channel 4 Aux Send			Aux
+Map	fader_5		Channel 5 Aux Send			Aux
+Map	fader_6		Channel 6 Aux Send			Aux
+Map	device_encoder_7		Aux Return Level			Aux
+
+Map	fader_9		Master Level

@@ -1,0 +1,155 @@
+Scope	Propellerheads	Redrum Drum Computer
+Define Group	Page	Level	Pan	Send 1	Send 2	Pitch	Length	VelLvl	Inactive
+Define Group	Page2	Special	Pattern	Select	Inactive2
+Define Group	PGroup	Page	Page2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Redrum"
+Map	device_icon		"CIRCLE_DRUMS"
+
+Map	select_device_page_1		Page=Level
+Map	select_device_page_2		Page=Pan 
+Map	select_device_page_3		Page=Send 1
+Map	select_device_page_4		Page=Send 2
+Map	select_device_page_5		Page=Pitch
+Map	select_device_page_6		Page=Length
+Map	select_device_page_7		Page=VelLvl
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Special
+Map	select_device_page2_2		Page2=Pattern
+Map	select_device_page2_3		Page2=Select
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	fader_1		Drum 1 Level			Level
+Map	fader_2		Drum 2 Level			Level
+Map	fader_3		Drum 3 Level			Level
+Map	fader_4		Drum 4 Level			Level
+Map	fader_5		Drum 5 Level			Level
+Map	fader_6		Drum 6 Level			Level
+Map	fader_7		Drum 7 Level			Level
+Map	fader_8		Drum 8 Level			Level
+Map	device_encoder_1		Drum 9 Level			Level
+Map	device_encoder_2		Drum 10 Level			Level
+
+Map	fader_1		Drum 1 Pan			Pan
+Map	fader_2		Drum 2 Pan			Pan
+Map	fader_3		Drum 3 Pan			Pan
+Map	fader_4		Drum 4 Pan			Pan
+Map	fader_5		Drum 5 Pan			Pan
+Map	fader_6		Drum 6 Pan			Pan
+Map	fader_7		Drum 7 Pan			Pan
+Map	fader_8		Drum 8 Pan			Pan
+Map	device_encoder_1		Drum 9 Pan			Pan
+Map	device_encoder_2		Drum 10 Pan			Pan
+
+Map	fader_1		Drum 1 Send 1 Amount			Send 1
+Map	fader_2		Drum 2 Send 1 Amount			Send 1
+Map	fader_3		Drum 3 Send 1 Amount			Send 1
+Map	fader_4		Drum 4 Send 1 Amount			Send 1
+Map	fader_5		Drum 5 Send 1 Amount			Send 1
+Map	fader_6		Drum 6 Send 1 Amount			Send 1
+Map	fader_7		Drum 7 Send 1 Amount			Send 1
+Map	fader_8		Drum 8 Send 1 Amount			Send 1
+Map	device_encoder_1		Drum 9 Send 1 Amount			Send 1
+Map	device_encoder_2		Drum 10 Send 1 Amount			Send 1
+
+Map	fader_1		Drum 1 Send 2 Amount			Send 2
+Map	fader_2		Drum 2 Send 2 Amount			Send 2
+Map	fader_3		Drum 3 Send 2 Amount			Send 2
+Map	fader_4		Drum 4 Send 2 Amount			Send 2
+Map	fader_5		Drum 5 Send 2 Amount			Send 2
+Map	fader_6		Drum 6 Send 2 Amount			Send 2
+Map	fader_7		Drum 7 Send 2 Amount			Send 2
+Map	fader_8		Drum 8 Send 2 Amount			Send 2
+Map	device_encoder_1		Drum 9 Send 2 Amount			Send 2
+Map	device_encoder_2		Drum 10 Send 2 Amount			Send 2
+
+Map	fader_1		Drum 1 Pitch			Pitch
+Map	fader_2		Drum 2 Pitch			Pitch
+Map	fader_3		Drum 3 Pitch			Pitch
+Map	fader_4		Drum 4 Pitch			Pitch
+Map	fader_5		Drum 5 Pitch			Pitch
+Map	fader_6		Drum 6 Pitch			Pitch
+Map	fader_7		Drum 7 Pitch			Pitch
+Map	fader_8		Drum 8 Pitch			Pitch
+Map	device_encoder_1		Drum 9 Pitch			Pitch
+Map	device_encoder_2		Drum 10 Pitch			Pitch
+
+Map	fader_1		Drum 1 Length			Length
+Map	fader_2		Drum 2 Length			Length
+Map	fader_3		Drum 3 Length			Length
+Map	fader_4		Drum 4 Length			Length
+Map	fader_5		Drum 5 Length			Length
+Map	fader_6		Drum 6 Length			Length
+Map	fader_7		Drum 7 Length			Length
+Map	fader_8		Drum 8 Length			Length
+Map	device_encoder_1		Drum 9 Length			Length
+Map	device_encoder_2		Drum 10 Length			Length
+
+Map	fader_1		Drum 1 Vel to Level			VelLvl
+Map	fader_2		Drum 2 Vel to Level			VelLvl
+Map	fader_3		Drum 3 Vel to Level			VelLvl
+Map	fader_4		Drum 4 Vel to Level			VelLvl
+Map	fader_5		Drum 5 Vel to Level			VelLvl
+Map	fader_6		Drum 6 Vel to Level			VelLvl
+Map	fader_7		Drum 7 Vel to Level			VelLvl
+Map	fader_8		Drum 8 Vel to Level			VelLvl
+Map	device_encoder_1		Drum 9 Vel to Level			VelLvl
+Map	device_encoder_2		Drum 10 Vel to Level			VelLvl
+
+Map	fader_1		Drum 1 Tone			Special
+Map	fader_2		Drum 2 Tone			Special
+Map	fader_3		Drum 3 Sample Start			Special
+Map	fader_4		Drum 4 Sample Start			Special
+Map	fader_5		Drum 5 Sample Start			Special
+Map	fader_6		Drum 6 Pitch Bend Amount			Special
+Map	fader_7		Drum 7 Pitch Bend Amount			Special
+Map	fader_8		Drum 10 Tone			Special
+
+Map	device_encoder_1		Drum 1 Vel to Tone			Special
+Map	device_encoder_2		Drum 2 Vel to Tone			Special
+Map	device_encoder_3		Drum 3 Vel to Sample Start			Special
+Map	device_encoder_4		Drum 4 Vel to Sample Start			Special
+Map	device_encoder_5		Drum 5 Vel to Sample Start			Special
+Map	device_encoder_6		Drum 6 Vel to Pitch Bend			Special
+Map	device_encoder_7		Drum 7 Vel to Pitch Bend			Special
+Map	device_encoder_8		Drum 10 Vel to Tone			Special
+
+Map	fader_1		Run			Pattern
+Map	fader_2		Pattern Enable			Pattern
+Map	fader_3		Enable Pattern Section Playback			Pattern
+Map	fader_4		Shuffle			Pattern
+Map	fader_5		Edit Flam			Pattern
+Map	fader_6		Channel 8 and 9 Exclusive			Pattern
+Map	fader_7		High Quality Interpolation			Pattern
+
+Map	device_encoder_1		Selected Pattern			Pattern
+Map	device_encoder_2		Pattern Select in Bank			Pattern
+Map	device_encoder_3		Bank Select			Pattern
+Map	device_encoder_4		Resolution			Pattern
+Map	device_encoder_5		Steps			Pattern
+Map	device_encoder_6		Flam Amount			Pattern
+Map	device_encoder_7		Edit Steps			Pattern
+Map	device_encoder_8		Edit Accent			Pattern
+
+Map	fader_1		Select Drum 1			Select
+Map	fader_2		Select Drum 2			Select
+Map	fader_3		Select Drum 3			Select
+Map	fader_4		Select Drum 4			Select
+Map	fader_5		Select Drum 5			Select
+Map	fader_6		Select Drum 6			Select
+Map	fader_7		Select Drum 7			Select
+Map	fader_8		Select Drum 8			Select
+
+Map	device_encoder_1		Select Drum 9			Select
+Map	device_encoder_2		Select Drum 10			Select
+Map	device_encoder_3		Pattern 1			Select
+Map	device_encoder_4		Pattern 2			Select
+Map	device_encoder_5		Pattern 3			Select
+Map	device_encoder_6		Pattern 4			Select
+Map	device_encoder_7		Pattern 5			Select
+Map	device_encoder_8		Pattern 6			Select
+
+Map	fader_9		Master Level
